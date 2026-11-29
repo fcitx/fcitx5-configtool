@@ -227,9 +227,10 @@ public:
                 .toString();
         inputPanel["PageButtonAlignment"] = "Last Candidate";
 
-        inputPanel["NormalColor"] =
+        auto &menu = config["Menu"];
+        menu["NormalColor"] =
             toFcitxColor(theme_->color(Plasma::Theme::TextColor)).toString();
-        inputPanel["HighlightCandidateColor"] =
+        menu["HighlightCandidateColor"] =
             toFcitxColor(theme_->color(Plasma::Theme::TextColor)).toString();
 
         for (int scale = 1; scale <= maximumScale; scale++) {
