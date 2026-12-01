@@ -16,6 +16,7 @@
 #include <memory>
 
 class QDBusPendingCallWatcher;
+class QPushButton;
 
 namespace Ui {
 class LayoutSelector;
@@ -25,7 +26,6 @@ namespace fcitx {
 namespace kcm {
 
 class DBusProvider;
-class KeyboardLayoutWidget;
 class LanguageFilterModel;
 class LayoutInfoModel;
 class VariantInfoModel;
@@ -48,12 +48,13 @@ private Q_SLOTS:
     void languageComboBoxChanged();
     void layoutComboBoxChanged();
     void variantComboBoxChanged();
+    void previewLayout();
 
 private:
     std::unique_ptr<Ui::LayoutSelector> ui_;
     DBusProvider *dbus_;
     LayoutProvider *layoutProvider_;
-    KeyboardLayoutWidget *keyboardLayoutWidget_ = nullptr;
+    QPushButton *previewButton_ = nullptr;
     Iso639 iso639_;
 
     QString preSelectLayout_;

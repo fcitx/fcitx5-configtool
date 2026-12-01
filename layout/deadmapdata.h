@@ -7,57 +7,61 @@
 #ifndef _LAYOUT_DEADMAPDATA_H_
 #define _LAYOUT_DEADMAPDATA_H_
 
-struct DeadMap {
-    unsigned int dead;
-    unsigned int nondead;
-} deadMapData[] = {
+#include <xkbcommon/xkbcommon-keysyms.h>
+#include <xkbcommon/xkbcommon.h>
 
-    {XK_dead_grave, 0x0060},
-    {XK_dead_acute, 0x00b4},
-    {XK_dead_circumflex, 0x02c6},
-    {XK_dead_tilde, 0x02dc},
-    {XK_dead_macron, 0x00af},
-    {XK_dead_breve, 0x02D8},
-    {XK_dead_abovedot, 0x02D9},
-    {XK_dead_diaeresis, 0x00A8},
-    {XK_dead_abovering, 0x02DA},
-    {XK_dead_doubleacute, 0x02DD},
-    {XK_dead_caron, 0x02C7},
-    {XK_dead_cedilla, 0x00B8},
-    {XK_dead_ogonek, 0x02DB},
-    {XK_dead_iota, 0x0269},
-    {XK_dead_voiced_sound, 0x309B},
-    {XK_dead_semivoiced_sound, 0x309A},
-    {XK_dead_belowdot, 0x0323},
-    {XK_dead_hook, 0x0309},
-    {XK_dead_horn, 0x031b},
-    {XK_dead_stroke, 0x0335},
-    {XK_dead_abovecomma, 0x0312},
-    {XK_dead_abovereversedcomma, 0x0314},
-    {XK_dead_doublegrave, 0x030f},
-    {XK_dead_belowring, 0x0325},
-    {XK_dead_belowmacron, 0x0331},
-    {XK_dead_belowcircumflex, 0x032D},
-    {XK_dead_belowtilde, 0x0330},
-    {XK_dead_belowbreve, 0x032e},
-    {XK_dead_belowdiaeresis, 0x0324},
-    {XK_dead_invertedbreve, 0x0311},
-    {XK_dead_belowcomma, 0x0326},
-    {XK_dead_currency, 0x00A4},
+struct DeadMap {
+    xkb_keysym_t dead;
+    char32_t nondead;
+};
+
+inline constexpr DeadMap deadMapData[] = {
+    {.dead = XKB_KEY_dead_grave, .nondead = 0x0060},
+    {.dead = XKB_KEY_dead_acute, .nondead = 0x00b4},
+    {.dead = XKB_KEY_dead_circumflex, .nondead = 0x02c6},
+    {.dead = XKB_KEY_dead_tilde, .nondead = 0x02dc},
+    {.dead = XKB_KEY_dead_macron, .nondead = 0x00af},
+    {.dead = XKB_KEY_dead_breve, .nondead = 0x02D8},
+    {.dead = XKB_KEY_dead_abovedot, .nondead = 0x02D9},
+    {.dead = XKB_KEY_dead_diaeresis, .nondead = 0x00A8},
+    {.dead = XKB_KEY_dead_abovering, .nondead = 0x02DA},
+    {.dead = XKB_KEY_dead_doubleacute, .nondead = 0x02DD},
+    {.dead = XKB_KEY_dead_caron, .nondead = 0x02C7},
+    {.dead = XKB_KEY_dead_cedilla, .nondead = 0x00B8},
+    {.dead = XKB_KEY_dead_ogonek, .nondead = 0x02DB},
+    {.dead = XKB_KEY_dead_iota, .nondead = 0x0269},
+    {.dead = XKB_KEY_dead_voiced_sound, .nondead = 0x309B},
+    {.dead = XKB_KEY_dead_semivoiced_sound, .nondead = 0x309A},
+    {.dead = XKB_KEY_dead_belowdot, .nondead = 0x0323},
+    {.dead = XKB_KEY_dead_hook, .nondead = 0x0309},
+    {.dead = XKB_KEY_dead_horn, .nondead = 0x031b},
+    {.dead = XKB_KEY_dead_stroke, .nondead = 0x0335},
+    {.dead = XKB_KEY_dead_abovecomma, .nondead = 0x0312},
+    {.dead = XKB_KEY_dead_abovereversedcomma, .nondead = 0x0314},
+    {.dead = XKB_KEY_dead_doublegrave, .nondead = 0x030f},
+    {.dead = XKB_KEY_dead_belowring, .nondead = 0x0325},
+    {.dead = XKB_KEY_dead_belowmacron, .nondead = 0x0331},
+    {.dead = XKB_KEY_dead_belowcircumflex, .nondead = 0x032D},
+    {.dead = XKB_KEY_dead_belowtilde, .nondead = 0x0330},
+    {.dead = XKB_KEY_dead_belowbreve, .nondead = 0x032e},
+    {.dead = XKB_KEY_dead_belowdiaeresis, .nondead = 0x0324},
+    {.dead = XKB_KEY_dead_invertedbreve, .nondead = 0x0311},
+    {.dead = XKB_KEY_dead_belowcomma, .nondead = 0x0326},
+    {.dead = XKB_KEY_dead_currency, .nondead = 0x00A4},
 
     /* dead vowels for universal syllable entry */
-    {XK_dead_a, 0x0061},
-    {XK_dead_A, 0x0041},
-    {XK_dead_e, 0x0065},
-    {XK_dead_E, 0x0045},
-    {XK_dead_i, 0x0069},
-    {XK_dead_I, 0x0049},
-    {XK_dead_o, 0x006f},
-    {XK_dead_O, 0x004f},
-    {XK_dead_u, 0x0075},
-    {XK_dead_U, 0x0055},
-    {XK_dead_small_schwa, 0x0259},
-    {XK_dead_capital_schwa, 0x018F},
+    {.dead = XKB_KEY_dead_a, .nondead = 0x0061},
+    {.dead = XKB_KEY_dead_A, .nondead = 0x0041},
+    {.dead = XKB_KEY_dead_e, .nondead = 0x0065},
+    {.dead = XKB_KEY_dead_E, .nondead = 0x0045},
+    {.dead = XKB_KEY_dead_i, .nondead = 0x0069},
+    {.dead = XKB_KEY_dead_I, .nondead = 0x0049},
+    {.dead = XKB_KEY_dead_o, .nondead = 0x006f},
+    {.dead = XKB_KEY_dead_O, .nondead = 0x004f},
+    {.dead = XKB_KEY_dead_u, .nondead = 0x0075},
+    {.dead = XKB_KEY_dead_U, .nondead = 0x0055},
+    {.dead = XKB_KEY_dead_small_schwa, .nondead = 0x0259},
+    {.dead = XKB_KEY_dead_capital_schwa, .nondead = 0x018F},
 };
 
 #endif // _LAYOUT_DEADMAPDATA_H_
