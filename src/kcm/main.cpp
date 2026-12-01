@@ -11,6 +11,8 @@
 #include "imconfig.h"
 #include "layoutprovider.h"
 #include <KAboutData>
+#include <KConfig>
+#include <KConfigGroup>
 #include <KLocalizedString>
 #include <KPluginFactory>
 #include <QDBusArgument>
@@ -433,6 +435,12 @@ void FcitxModule::fixInputMethod() {
     imEntries.push_front(imEntry);
     imConfig_->setIMEntries(imEntries);
     imConfig_->emitChanged();
+}
+
+QString FcitxModule::keyboardModel() const {
+    KConfig config(QStringLiteral("kxkbrc"), KConfig::SimpleConfig);
+    return config.group(QStringLiteral("Layout"))
+        .readEntry(QStringLiteral("Model"), QString());
 }
 
 } // namespace fcitx::kcm

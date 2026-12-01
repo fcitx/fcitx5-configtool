@@ -94,6 +94,7 @@ public Q_SLOTS:
     void runFcitx();
     void fixLayout();
     void fixInputMethod();
+    QString keyboardModel() const;
 
 Q_SIGNALS:
     void availabilityChanged(bool avail);

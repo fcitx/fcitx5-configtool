@@ -6,15 +6,21 @@
 
 #include "layoutselector.h"
 #include "dbusprovider.h"
-#include "keyboardlayoutwidget.h"
 #include "layoutmodel.h"
 #include "ui_layoutselector.h"
+#include <QCoreApplication>
 #include <QDBusPendingCallWatcher>
 #include <QDialog>
 #include <QDialogButtonBox>
+#include <QDir>
+#include <QFileInfo>
+#include <QHBoxLayout>
+#include <QIcon>
+#include <QProcess>
 #include <QPushButton>
 #include <QStringListModel>
 #include <fcitx-utils/i18n.h>
+#include <fcitx-utils/standardpaths.h>
 #include <fcitxqtdbustypes.h>
 
 namespace fcitx {
@@ -44,13 +50,16 @@ LayoutSelector::LayoutSelector(DBusProvider *dbus, QWidget *parent)
     connect(ui_->variantComboBox,
             qOverload<int>(&QComboBox::currentIndexChanged), this,
             &LayoutSelector::variantComboBoxChanged);
-    if (qApp->platformName() == "xcb") {
-        keyboardLayoutWidget_ = new KeyboardLayoutWidget(this);
-        keyboardLayoutWidget_->setMinimumSize(QSize(400, 200));
-        keyboardLayoutWidget_->setSizePolicy(QSizePolicy::Expanding,
-                                             QSizePolicy::Expanding);
-        ui_->verticalLayout->addWidget(keyboardLayoutWidget_);
-    }
+    previewButton_ =
+        new QPushButton(QIcon::fromTheme(QStringLiteral("input-keyboard")),
+                        _("&Preview"), this);
+    previewButton_->setEnabled(false);
+    connect(previewButton_, &QPushButton::clicked, this,
+            &LayoutSelector::previewLayout);
+    auto *previewLayoutRow = new QHBoxLayout();
+    previewLayoutRow->addStretch();
+    previewLayoutRow->addWidget(previewButton_);
+    ui_->verticalLayout->addLayout(previewLayoutRow);
 }
 
 LayoutSelector::~LayoutSelector() {}
@@ -80,11 +89,12 @@ LayoutSelector::selectLayout(QWidget *parent, DBusProvider *dbus,
     if (ok) {
         *ok = !!ret;
     }
-    if (ret) {
-        return layoutSelector->layout();
-    } else {
-        return {};
+    std::pair<QString, QString> result;
+    if (ret && dialog) {
+        result = layoutSelector->layout();
     }
+    delete dialog;
+    return result;
 }
 
 void LayoutSelector::setLayout(const QString &layout, const QString &variant) {
@@ -124,18 +134,35 @@ void LayoutSelector::layoutComboBoxChanged() {
 }
 
 void LayoutSelector::variantComboBoxChanged() {
-    if (!keyboardLayoutWidget_) {
+    if (!previewButton_) {
         return;
     }
 
     auto layout = ui_->layoutComboBox->currentData().toString();
-    auto variant = ui_->variantComboBox->currentData().toString();
-    if (layout.isEmpty()) {
-        keyboardLayoutWidget_->setVisible(false);
-    } else {
-        keyboardLayoutWidget_->setKeyboardLayout(layout, variant);
-        keyboardLayoutWidget_->setVisible(true);
+    previewButton_->setEnabled(!layout.isEmpty());
+}
+
+void LayoutSelector::previewLayout() {
+    const auto [layoutName, variantName] = layout();
+    if (layoutName.isEmpty()) {
+        return;
     }
+
+    QString program = QDir(QCoreApplication::applicationDirPath())
+                          .filePath(QStringLiteral("kbd-layout-viewer5"));
+    if (!QFileInfo(program).isExecutable()) {
+        program = QString::fromStdString(
+            StandardPaths::fcitxPath("bindir", "kbd-layout-viewer5"));
+        if (!QFileInfo(program).isExecutable()) {
+            program = QStringLiteral("kbd-layout-viewer5");
+        }
+    }
+
+    QStringList args{QStringLiteral("-l"), layoutName};
+    if (!variantName.isEmpty()) {
+        args << QStringLiteral("-v") << variantName;
+    }
+    QProcess::startDetached(program, args);
 }
 
 } // namespace kcm

@@ -1,0 +1,67 @@
+# SPDX-FileCopyrightText: 2026 CSSlayer <wengxt@gmail.com>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+version = 1
+
+# Keyboard geometry JSON files are generated from xkeyboard-config geometry
+# definitions via layout/tools/dump_xkb_geometry.cpp.
+
+[[annotations]]
+path = [
+    "layout/geometries/abnt2.json",
+    "layout/geometries/jp106.json",
+    "layout/geometries/kr106.json",
+    "layout/geometries/pc101.json",
+    "layout/geometries/pc102.json",
+    "layout/geometries/pc104.json",
+    "layout/geometries/pc104alt.json",
+    "layout/geometries/pc105.json",
+    "layout/geometries/pc86.json",
+]
+SPDX-FileCopyrightText = [
+    "1996, 1998 The Open Group",
+    "xkeyboard-config contributors",
+]
+SPDX-License-Identifier = "MIT-open-group"
+
+[[annotations]]
+path = "layout/geometries/hhk.json"
+SPDX-FileCopyrightText = "2002 Doug Palmer <doug@charvolant.org>"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "layout/geometries/applealu_ansi.json",
+    "layout/geometries/applealu_iso.json",
+    "layout/geometries/applealu_jis.json",
+]
+SPDX-FileCopyrightText = "xkeyboard-config contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "layout/geometries/thinkpad.json",
+    "layout/geometries/thinkpad60.json",
+]
+SPDX-FileCopyrightText = [
+    "Alexander Pohoyda <alexander.pohoyda@gmx.net>",
+    "xkeyboard-config contributors",
+]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "layout/geometries/tm2030USB.json"
+SPDX-FileCopyrightText = [
+    "Frédéric Boiteux <fboiteux@free.fr>",
+    "Gildas Cotomale <gildas.cotomale@gmail.com>",
+    "xkeyboard-config contributors",
+]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "layout/geometries/kinesis.json",
+    "layout/geometries/microsoft.json",
+]
+SPDX-FileCopyrightText = "xkeyboard-config contributors"
+SPDX-License-Identifier = "MIT"
