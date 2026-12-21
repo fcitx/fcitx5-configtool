@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-09-04 20:24+0000\n"
+"POT-Creation-Date: 2026-12-21 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -73,7 +73,7 @@ msgstr "Aktivera igen"
 #: src/kcm/ui/AddonPage.qml:74 src/kcm/ui/AddIMPage.qml:59
 #, kde-format
 msgid "Search..."
-msgstr "Sök ..."
+msgstr "Sök …"
 
 #: src/kcm/ui/AddonPage.qml:109
 #, kde-format
@@ -120,7 +120,7 @@ msgstr "Visa &avancerade alternativ"
 #: src/kcm/ui/SaveWarningDialog.qml:16
 #, kde-format
 msgid "Some config is not saved"
-msgstr "Viss konfiguration är inte sparad"
+msgstr "Vissa inställningar har inte sparats"
 
 #: src/kcm/ui/SaveWarningDialog.qml:21
 #, kde-format
@@ -205,7 +205,7 @@ msgstr "Konfigurera tillägg ..."
 #: src/kcm/ui/main.qml:227
 #, kde-format
 msgid "Add Input Method..."
-msgstr "Lägg till inmatningssätt ..."
+msgstr "Lägg till inmatningsmetod…"
 
 #: src/kcm/ui/main.qml:237
 #, kde-format
@@ -244,8 +244,8 @@ msgid ""
 "Your currently configured input method does not match your layout, do you "
 "want to change the layout setting?"
 msgstr ""
-"Ditt nuvarande konfigurerade inmatningssätt matchar inte layouten. Vill du "
-"ändra layoutinställningen?"
+"Den konfigurerade inmatningsmetoden matchar inte layouten. Vill du ändra "
+"layoutinställningen?"
 
 #: src/kcm/ui/main.qml:293 src/kcm/ui/main.qml:312
 #, kde-format
@@ -258,8 +258,8 @@ msgid ""
 "Your currently configured input method does not match your selected layout, "
 "do you want to add the corresponding input method for the layout?"
 msgstr ""
-"Ditt nuvarande konfigurerade inmatningssätt matchar inte den valda layouten. "
-"Vill du lägga till motsvarande inmatningssätt för layouten?"
+"Den konfigurerade inmatningsmetoden matchar inte den valda layouten. Vill du "
+"lägga till motsvarande inmatningsmetod för layouten?"
 
 #: src/kcm/ui/main.qml:324
 #, kde-format
@@ -269,12 +269,12 @@ msgstr "Grupp:"
 #: src/kcm/ui/main.qml:366
 #, kde-format
 msgid "Input Method Off"
-msgstr "Inmatningssätt av"
+msgstr "Inmatningsmetod av"
 
 #: src/kcm/ui/main.qml:366
 #, kde-format
 msgid "Input Method On"
-msgstr "Inmatningssätt på"
+msgstr "Inmatningsmetod på"
 
 #: src/kcm/ui/ConfigGroup.qml:71
 #, kde-format
@@ -330,7 +330,7 @@ msgstr "Tom symbol"
 #: src/kcm/ui/AddIMPage.qml:14
 #, kde-format
 msgid "Add Input Method"
-msgstr "Lägg till inmatningssätt"
+msgstr "Lägg till inmatningsmetod"
 
 #: src/kcm/ui/AddIMPage.qml:29
 #, kde-format
@@ -343,42 +343,42 @@ msgctxt "@title:window"
 msgid "Select Color"
 msgstr "Välj färg"
 
-#: src/plasmathemegenerator/main.cpp:89
+#: src/plasmathemegenerator/main.cpp:101
 #, kde-format
 msgid "Generate Fcitx 5 Classic UI Theme based on Plasma theme"
 msgstr "Skapa Fcitx 5 Classic UI-tema baserat på Plasma-tema"
 
-#: src/plasmathemegenerator/main.cpp:93
+#: src/plasmathemegenerator/main.cpp:105
 #, kde-format
 msgid "Plasma theme name <name> "
 msgstr "Namn på Plasma-tema <name> "
 
-#: src/plasmathemegenerator/main.cpp:93
+#: src/plasmathemegenerator/main.cpp:105
 #, kde-format
 msgid "name"
 msgstr "namn"
 
-#: src/plasmathemegenerator/main.cpp:94
+#: src/plasmathemegenerator/main.cpp:106
 #, kde-format
 msgid "Output path <output> "
 msgstr "Utdatasökväg <output> "
 
-#: src/plasmathemegenerator/main.cpp:94
+#: src/plasmathemegenerator/main.cpp:106
 #, kde-format
 msgid "output"
 msgstr "utdata"
 
-#: src/plasmathemegenerator/main.cpp:95
+#: src/plasmathemegenerator/main.cpp:107
 #, kde-format
 msgid "File descriptor <fd> "
 msgstr "Filbeskrivare <fd> "
 
-#: src/plasmathemegenerator/main.cpp:96
+#: src/plasmathemegenerator/main.cpp:108
 #, kde-format
 msgid "fd"
 msgstr "fd"
 
-#: src/plasmathemegenerator/main.cpp:191
+#: src/plasmathemegenerator/main.cpp:211
 #, kde-format
 msgid "Theme generated from Plasma Theme %1"
 msgstr "Tema skapat från Plasma-tema %1"
@@ -391,9 +391,9 @@ msgstr "tangentbord,inmatning,im,fcitx"
 #: src/kcm/kcm_fcitx5.json
 msgctxt "Name"
 msgid "Input Method"
-msgstr "Inmatningssätt"
+msgstr "Inmatningsmetod"
 
 #: src/kcm/kcm_fcitx5.json
 msgctxt "Description"
 msgid "Configure Input Method"
-msgstr "Konfigurera inmatningssätt"
+msgstr "Konfigurera inmatningsmetod"

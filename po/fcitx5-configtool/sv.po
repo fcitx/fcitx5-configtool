@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-09-04 20:24+0000\n"
+"POT-Creation-Date: 2026-12-21 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -76,7 +76,7 @@ msgid "&Apply"
 msgstr "&Verkställ"
 
 #: src/configtool/mainwindow.cpp:69
-#: src/lib/configwidgetslib/configwidget.cpp:246
+#: src/lib/configwidgetslib/configwidget.cpp:252
 #: src/lib/configwidgetslib/fontbutton.cpp:47
 #: src/lib/configwidgetslib/layoutselector.cpp:73
 #: src/lib/configwidgetslib/optionwidget.cpp:620
@@ -92,7 +92,7 @@ msgid "&Reset"
 msgstr "&Återställ"
 
 #: src/configtool/mainwindow.cpp:73
-#: src/lib/configwidgetslib/configwidget.cpp:249
+#: src/lib/configwidgetslib/configwidget.cpp:255
 msgid "Restore &Defaults"
 msgstr "Återställ &standardvärden"
 
@@ -146,7 +146,7 @@ msgstr "%1 (%2)"
 
 #: src/lib/configlib/addonmodel.cpp:36
 msgid "Frontend"
-msgstr "Framände"
+msgstr "Gränssnitt"
 
 #: src/lib/configlib/addonmodel.cpp:36
 msgid "Loader"
@@ -160,7 +160,7 @@ msgstr "Modul"
 msgid "UI"
 msgstr "Gränssnitt"
 
-#: src/lib/configwidgetslib/configwidget.cpp:247
+#: src/lib/configwidgetslib/configwidget.cpp:253
 #: src/lib/configwidgetslib/fontbutton.cpp:48
 #: src/lib/configwidgetslib/optionwidget.cpp:621
 msgid "&Cancel"
@@ -357,7 +357,7 @@ msgstr "Global konfiguration"
 
 #: src/migrator/global/globalconfigmigrator.cpp:53
 msgid "Migrate global key option from Fcitx 4"
-msgstr "Migrera alternativet för global tangent till Fcitx 4"
+msgstr "Migrera alternativet för global tangent från Fcitx 4"
 
 #: src/migrator/global/globalconfigmigrator.cpp:95
 msgid "Migrating global hotkey key option..."
@@ -503,7 +503,7 @@ msgstr "Fel uppstod: %1 %2"
 #. namespace
 #: src/migrator/kkc/kkcmigrator.cpp:39
 msgid "Kkc"
-msgstr "Kkc"
+msgstr "KKC"
 
 #: src/migrator/kkc/kkcmigrator.cpp:42
 msgid "Migrate Kkc dictionary from Fcitx 4"
@@ -511,7 +511,7 @@ msgstr "Migrera Kkc-ordbok från Fcitx 4"
 
 #: src/migrator/kkc/kkcmigrator.cpp:77
 msgid "Migrating Kkc rule option..."
-msgstr "Migrerar alternativet för Kkc-regel …"
+msgstr "Migrerar alternativet för KKC-regler …"
 
 #. namespace
 #: src/migrator/table/tablemigrator.cpp:41
