@@ -71,12 +71,14 @@ target_link_libraries(kbd-layout-viewer5
         XKBCommon::XKBCommon
         layoutqml
 )
-if (QT_FEATURE_wayland)
+if (HAVE_QT_WAYLAND)
     target_sources(kbd-layout-viewer5 PRIVATE platformkeymap_wayland.cpp)
+    target_compile_definitions(kbd-layout-viewer5 PRIVATE FCITX_LAYOUT_HAVE_WAYLAND)
     target_link_libraries(kbd-layout-viewer5 PRIVATE PkgConfig::WaylandClient)
 endif()
 if (QT_FEATURE_xcb)
     target_sources(kbd-layout-viewer5 PRIVATE platformkeymap_x11.cpp)
+    target_compile_definitions(kbd-layout-viewer5 PRIVATE FCITX_LAYOUT_HAVE_X11)
     target_link_libraries(kbd-layout-viewer5 PRIVATE XKBCommon::X11 PkgConfig::Xcb)
 endif()
 

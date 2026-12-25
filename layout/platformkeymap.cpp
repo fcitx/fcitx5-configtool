@@ -5,8 +5,6 @@
  *
  */
 #include "platformkeymap.h"
-#include <QtCore/qtconfigmacros.h>
-#include <QtGui/qtguiglobal.h>
 #include <memory>
 #include <xkbcommon/xkbcommon.h>
 
@@ -19,13 +17,13 @@ createPlatformKeymapWatcher(const QGuiApplication *app,
     if (!app || !context || !callback) {
         return {};
     }
-#if defined(QT_FEATURE_wayland) && QT_CONFIG(wayland)
+#ifdef FCITX_LAYOUT_HAVE_WAYLAND
     if (auto watcher =
             detail::createWaylandKeymapWatcher(app, context, callback)) {
         return watcher;
     }
 #endif
-#if defined(QT_FEATURE_xcb) && QT_CONFIG(xcb)
+#ifdef FCITX_LAYOUT_HAVE_X11
     if (auto watcher = detail::createX11KeymapWatcher(app, context, callback)) {
         return watcher;
     }
