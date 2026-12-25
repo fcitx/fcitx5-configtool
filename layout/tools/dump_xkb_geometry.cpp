@@ -5,9 +5,10 @@
  *
  * Offline tool to dump XKB geometry definitions into JSON files.
  * Build standalone (not part of the main CMake build):
- *   g++ -std=c++17 -O2 -fPIC layout/tools/dump_xkb_geometry.cpp -o
- * /tmp/dump_xkb_geometry \
+ *   g++ -std=c++17 -O2 -fPIC layout/tools/dump_xkb_geometry.cpp \
+ *       -o /tmp/dump_xkb_geometry \
  *       $(pkg-config --cflags --libs xkbfile x11 Qt6Core)
+ *
  * Usage:
  *   /tmp/dump_xkb_geometry layout/geometries
  */
@@ -100,6 +101,30 @@ struct GeometrySpec {
     const char *id;
     const char *includeExpr;
 };
+
+QString normalizeEvdevKeyName(const QString &name) {
+    // Work around legacy xfree86 geometry key names missing from evdev
+    // keycodes.
+    if (name == QLatin1String("AE00")) {
+        return QStringLiteral("TLDE");
+    }
+    if (name == QLatin1String("AD13")) {
+        return QStringLiteral("BKSL");
+    }
+    if (name == QLatin1String("AB00")) {
+        return QStringLiteral("LSGT");
+    }
+    if (name == QLatin1String("I6A")) {
+        return QStringLiteral("I166");
+    }
+    if (name == QLatin1String("I69")) {
+        return QStringLiteral("I167");
+    }
+    if (name == QLatin1String("I1F")) {
+        return QStringLiteral("I156");
+    }
+    return name;
+}
 
 constexpr GeometrySpec kDefaultGeometries[] = {
     {"pc104", "pc(pc104)"},
@@ -244,7 +269,8 @@ bool dumpGeometry(const GeometrySpec &spec, const QString &outDir) {
                     char keyNameBuf[XkbKeyNameLength + 1] = {};
                     std::memcpy(keyNameBuf, xkbkey->name.name,
                                 XkbKeyNameLength);
-                    dk.name = QString::fromLatin1(keyNameBuf);
+                    dk.name =
+                        normalizeEvdevKeyName(QString::fromLatin1(keyNameBuf));
                     dk.r = round2(outline->corner_radius / 10.0);
                     dk.angle = round2(section->angle / 10.0);
                     dk.mod = (xkbkey->color_ndx != majorityColor);
