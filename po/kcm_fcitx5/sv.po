@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-21 20:24+0000\n"
+"POT-Creation-Date: 2026-12-26 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -147,7 +147,7 @@ msgstr "Namn:"
 msgid "Group Name"
 msgstr "Gruppnamn"
 
-#: src/kcm/ui/main.qml:112 src/kcm/ui/SelectLayoutSheet.qml:82
+#: src/kcm/ui/main.qml:112 src/kcm/ui/SelectLayoutSheet.qml:183
 #, kde-format
 msgid "Ok"
 msgstr "OK"
@@ -281,22 +281,32 @@ msgstr "Inmatningsmetod på"
 msgid "%1:"
 msgstr "%1:"
 
-#: src/kcm/ui/SelectLayoutSheet.qml:32
+#: src/kcm/ui/SelectLayoutSheet.qml:59
 #, kde-format
 msgid "Language:"
 msgstr "Språk:"
 
-#: src/kcm/ui/SelectLayoutSheet.qml:46
+#: src/kcm/ui/SelectLayoutSheet.qml:74
 #, kde-format
 msgid "Layout:"
 msgstr "Layout:"
 
-#: src/kcm/ui/SelectLayoutSheet.qml:61
+#: src/kcm/ui/SelectLayoutSheet.qml:91
 #, kde-format
 msgid "Variant:"
 msgstr "Variant:"
 
-#: src/kcm/ui/SelectLayoutSheet.qml:73
+#: src/kcm/ui/SelectLayoutSheet.qml:162
+#, kde-format
+msgid "Press keys to test the layout."
+msgstr ""
+
+#: src/kcm/ui/SelectLayoutSheet.qml:163
+#, kde-format
+msgid "Click the keyboard preview to test keys."
+msgstr ""
+
+#: src/kcm/ui/SelectLayoutSheet.qml:174
 #, kde-format
 msgid "Clear"
 msgstr "Rensa"

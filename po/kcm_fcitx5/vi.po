@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-09-04 20:24+0000\n"
+"POT-Creation-Date: 2026-12-26 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Xuetian Weng <wengxt@gmail.com>, 2026\n"
 "Language-Team: Vietnamese (https://app.transifex.com/fcitx/teams/12005/vi/)\n"
@@ -146,7 +146,7 @@ msgstr ""
 msgid "Group Name"
 msgstr ""
 
-#: src/kcm/ui/main.qml:112 src/kcm/ui/SelectLayoutSheet.qml:82
+#: src/kcm/ui/main.qml:112 src/kcm/ui/SelectLayoutSheet.qml:183
 #, kde-format
 msgid "Ok"
 msgstr ""
@@ -280,22 +280,32 @@ msgstr "Kiểu Gõ Bật"
 msgid "%1:"
 msgstr ""
 
-#: src/kcm/ui/SelectLayoutSheet.qml:32
+#: src/kcm/ui/SelectLayoutSheet.qml:59
 #, kde-format
 msgid "Language:"
 msgstr "Ngôn Ngữ:"
 
-#: src/kcm/ui/SelectLayoutSheet.qml:46
+#: src/kcm/ui/SelectLayoutSheet.qml:74
 #, kde-format
 msgid "Layout:"
 msgstr ""
 
-#: src/kcm/ui/SelectLayoutSheet.qml:61
+#: src/kcm/ui/SelectLayoutSheet.qml:91
 #, kde-format
 msgid "Variant:"
 msgstr ""
 
-#: src/kcm/ui/SelectLayoutSheet.qml:73
+#: src/kcm/ui/SelectLayoutSheet.qml:162
+#, kde-format
+msgid "Press keys to test the layout."
+msgstr ""
+
+#: src/kcm/ui/SelectLayoutSheet.qml:163
+#, kde-format
+msgid "Click the keyboard preview to test keys."
+msgstr ""
+
+#: src/kcm/ui/SelectLayoutSheet.qml:174
 #, kde-format
 msgid "Clear"
 msgstr ""
@@ -342,42 +352,42 @@ msgctxt "@title:window"
 msgid "Select Color"
 msgstr "Chọn Màu"
 
-#: src/plasmathemegenerator/main.cpp:89
+#: src/plasmathemegenerator/main.cpp:101
 #, kde-format
 msgid "Generate Fcitx 5 Classic UI Theme based on Plasma theme"
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:93
+#: src/plasmathemegenerator/main.cpp:105
 #, kde-format
 msgid "Plasma theme name <name> "
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:93
+#: src/plasmathemegenerator/main.cpp:105
 #, kde-format
 msgid "name"
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:94
+#: src/plasmathemegenerator/main.cpp:106
 #, kde-format
 msgid "Output path <output> "
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:94
+#: src/plasmathemegenerator/main.cpp:106
 #, kde-format
 msgid "output"
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:95
+#: src/plasmathemegenerator/main.cpp:107
 #, kde-format
 msgid "File descriptor <fd> "
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:96
+#: src/plasmathemegenerator/main.cpp:108
 #, kde-format
 msgid "fd"
 msgstr ""
 
-#: src/plasmathemegenerator/main.cpp:191
+#: src/plasmathemegenerator/main.cpp:211
 #, kde-format
 msgid "Theme generated from Plasma Theme %1"
 msgstr ""

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2025-12-11 20:24+0000\n"
+"POT-Creation-Date: 2026-12-26 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
 "Last-Translator: Popolon_Github, 2025\n"
 "Language-Team: French (https://app.transifex.com/fcitx/teams/12005/fr/)\n"
@@ -22,14 +22,176 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
 "1000000 == 0 ? 1 : 2;\n"
 
+#: layout/layoutviewerapp.cpp:40
+msgid "A general keyboard layout viewer"
+msgstr "Un visualiseur de disposition du clavier général"
+
+#: layout/layoutviewerapp.cpp:43
+msgid "Keyboard layout <group> (0-3)"
+msgstr "Disposition du clavier<group> (0-3)"
+
+#: layout/layoutviewerapp.cpp:43
+msgid "group"
+msgstr "groupe"
+
+#: layout/layoutviewerapp.cpp:44
+msgid "Keyboard <layout>"
+msgstr "Clavier <layout>"
+
+#: layout/layoutviewerapp.cpp:44
+msgid "layout"
+msgstr "disposition"
+
+#: layout/layoutviewerapp.cpp:45
+msgid "Keyboard layout <variant>"
+msgstr "Disposition du clavier <variant>"
+
+#: layout/layoutviewerapp.cpp:45
+msgid "variant"
+msgstr "variante"
+
+#: layout/layoutviewerapp.cpp:46
+msgid "Keyboard <model>"
+msgstr ""
+
+#: layout/layoutviewerapp.cpp:46
+msgid "model"
+msgstr ""
+
+#: layout/MainWindow.qml:20
+#, kde-format
+msgid "Keyboard Layout viewer"
+msgstr "Visionneuse de disposition de clavier"
+
+#: layout/MainWindow.qml:56
+#, kde-format
+msgid "Group %1"
+msgstr ""
+
+#: layout/MainWindow.qml:66
+#, kde-format
+msgid "Keyboard Model:"
+msgstr ""
+
+#: layout/MainWindow.qml:137
+#, kde-format
+msgid "Press keys to test the layout."
+msgstr ""
+
+#: layout/MainWindow.qml:138
+#, kde-format
+msgid "Click the keyboard preview to test keys."
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:105
+msgctxt "Keycap label"
+msgid "Ctrl"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:108
+msgctxt "Keycap label"
+msgid "Shift"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:111
+msgctxt "Keycap label"
+msgid "Alt"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:114
+msgctxt "Keycap label"
+msgid "Super"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:117
+msgctxt "Keycap label"
+msgid "Hyper"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:120
+msgctxt "Keycap label"
+msgid "Meta"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:122
+msgctxt "Keycap label"
+msgid "AltGr"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:124
+msgctxt "Keycap label"
+msgid "Level 5"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:126
+msgctxt "Keycap label"
+msgid "Compose"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:128
+msgctxt "Keycap label"
+msgid "Esc"
+msgstr ""
+
+#: src/configtool/mainwindow.cpp:57 src/lib/configlib/addonmodel.cpp:36
+msgid "Input Method"
+msgstr "Méthode de saisie"
+
+#: src/configtool/mainwindow.cpp:58
+msgid "Global Options"
+msgstr "Options globales"
+
+#: src/configtool/mainwindow.cpp:59
+msgid "Addons"
+msgstr "Modules complémentaires"
+
+#: src/configtool/mainwindow.cpp:68
+msgid "&Apply"
+msgstr "&Appliquer"
+
+#: src/configtool/mainwindow.cpp:69
+#: src/lib/configwidgetslib/configwidget.cpp:252
+#: src/lib/configwidgetslib/fontbutton.cpp:47
+#: src/lib/configwidgetslib/layoutselector.cpp:82
+#: src/lib/configwidgetslib/optionwidget.cpp:620
+msgid "&OK"
+msgstr "&OK"
+
+#: src/configtool/mainwindow.cpp:70
+msgid "&Close"
+msgstr "&Fermer"
+
+#: src/configtool/mainwindow.cpp:71
+msgid "&Reset"
+msgstr "&Réinitialiser"
+
+#: src/configtool/mainwindow.cpp:73
+#: src/lib/configwidgetslib/configwidget.cpp:255
+msgid "Restore &Defaults"
+msgstr "Restaurer les &défauts"
+
+#: src/configtool/mainwindow.cpp:137
+msgid "Apply configuration changes"
+msgstr "Appliquer les changements de configuration"
+
+#: src/configtool/mainwindow.cpp:138
+msgid "Do you want to save the changes or discard them?"
+msgstr "Voulez-vous enregistrer les modifications ou les annuler ?"
+
+#. i18n: file: src/configtool/mainwindow.ui:14
+#. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
+#: src/configtool/main.cpp:22 rc.cpp:3
+#, kde-format
+msgid "Fcitx Configuration"
+msgstr "Configuration Fcitx"
+
+#: src/lib/configlib/layoutprovider.cpp:81
+#: src/lib/configlib/layoutprovider.cpp:83
+msgid "Any language"
+msgstr "N'importe quelle langue"
+
 #: src/lib/configlib/layoutprovider.cpp:89
 #, kde-format
-msgid "%1 (%2)"
-msgstr "%1 (%2)"
-
-#: src/lib/configlib/model.cpp:60
-#, kde-format
-msgctxt "%1 is language name, %2 is country name"
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
@@ -38,61 +200,154 @@ msgstr "%1 (%2)"
 msgid "%1 - %2"
 msgstr "%1 -%2"
 
-#: src/migrator/lib/processrunner.cpp:66
+#: src/lib/configlib/layoutmodel.cpp:131
+msgid "Default"
+msgstr "Par défaut"
+
+#: src/lib/configlib/model.cpp:32
+msgid "Unknown"
+msgstr "Inconnu"
+
+#: src/lib/configlib/model.cpp:34
+msgid "Multilingual"
+msgstr "Multilingue"
+
+#: src/lib/configlib/model.cpp:60
 #, kde-format
-msgid "%1 crashed."
-msgstr "%1 a planté."
+msgctxt "%1 is language name, %2 is country name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
 
-#: src/migrator/lib/processrunner.cpp:73
-#, kde-format
-msgid "%1 failed to start."
-msgstr "%1 n'a pas pu démarrer."
+#: src/lib/configlib/addonmodel.cpp:36
+msgid "Frontend"
+msgstr "Frontal"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:519
-#: src/lib/configwidgetslib/optionwidget.cpp:530
-#: src/lib/configwidgetslib/optionwidget.cpp:536
-#: src/lib/configwidgetslib/optionwidget.cpp:539
-#: src/lib/configwidgetslib/optionwidget.cpp:542
-#: src/lib/configwidgetslib/optionwidget.cpp:545
-#: src/lib/configwidgetslib/optionwidget.cpp:548
-#: src/lib/configwidgetslib/optionwidget.cpp:551
-#, kde-format
-msgid "%1:"
-msgstr "%1  :"
+#: src/lib/configlib/addonmodel.cpp:36
+msgid "Loader"
+msgstr "Chargeur"
 
-#: src/configtool/mainwindow.cpp:68
-msgid "&Apply"
-msgstr "&Appliquer"
+#: src/lib/configlib/addonmodel.cpp:37
+msgid "Module"
+msgstr "Module"
 
-#: src/lib/configwidgetslib/configwidget.cpp:238
+#: src/lib/configlib/addonmodel.cpp:37
+msgid "UI"
+msgstr "Interface Utilisateur"
+
+#: src/lib/configwidgetslib/configwidget.cpp:253
 #: src/lib/configwidgetslib/fontbutton.cpp:48
-#: src/lib/configwidgetslib/optionwidget.cpp:595
+#: src/lib/configwidgetslib/optionwidget.cpp:621
 msgid "&Cancel"
 msgstr "&Annuler"
 
-#: src/lib/configwidgetslib/layoutselector.cpp:74
+#: src/lib/configwidgetslib/impage.cpp:124
+msgid ""
+"Found updates to fcitx installation. Do you want to check for new input "
+"methods with loaded addons? For Flatpak version of Fcitx, it is required to "
+"restart fcitx to load newly installed/updated addons. To do this, you may "
+"need to logout or restart your computer."
+msgstr ""
+
+#: src/lib/configwidgetslib/impage.cpp:130
+msgid "Update"
+msgstr "Mettre à jour"
+
+#. Restart action is the last action, so we can just remove/add without
+#. "ïnsert".
+#: src/lib/configwidgetslib/impage.cpp:137
+msgid "Restart"
+msgstr "Redémarrer"
+
+#: src/lib/configwidgetslib/impage.cpp:221
+msgid "Current group changed"
+msgstr "Le groupe actuel a changé"
+
+#: src/lib/configwidgetslib/impage.cpp:222
+msgid "Do you want to change group? Changes to current group will be lost!"
+msgstr ""
+"Voulez-vous changer de groupe ? Les modifications apportées au groupe actuel "
+"seront perdues !"
+
+#: src/lib/configwidgetslib/impage.cpp:299
+msgid "Select default layout"
+msgstr "Sélectionner la disposition par défaut"
+
+#: src/lib/configwidgetslib/impage.cpp:314
+msgid "Change Input method to match layout selection."
+msgstr ""
+"Changer la méthode de saisie pour qu'elle corresponde à la disposition "
+"sélectionnée."
+
+#: src/lib/configwidgetslib/impage.cpp:315
+msgid ""
+"Your currently configured input method does not match your selected layout, "
+"do you want to add the corresponding input method for the layout?"
+msgstr ""
+"La méthode de saisie actuellement configurée ne correspond pas à la "
+"disposition sélectionnée, voulez-vous ajouter la méthode de saisie "
+"correspondante à la disposition ?"
+
+#. i18n: file: src/lib/configwidgetslib/impage.ui:258
+#. i18n: ectx: property (toolTip), widget (QToolButton, layoutButton)
+#: src/lib/configwidgetslib/impage.cpp:360 rc.cpp:87
+#, kde-format
+msgid "Select Layout"
+msgstr "Sélectionner la disposition"
+
+#: src/lib/configwidgetslib/impage.cpp:393
+msgid "Change System layout to match input method selection."
+msgstr ""
+"Changer la disposition du système pour qu'elle corresponde à la méthode "
+"d'entrée sélectionnée."
+
+#: src/lib/configwidgetslib/impage.cpp:394
+msgid ""
+"Your currently configured input method does not match your layout, do you "
+"want to change the layout setting?"
+msgstr ""
+"La méthode de saisie actuellement configurée ne correspond pas à votre "
+"disposition, voulez-vous modifier le paramètre de la disposition ?"
+
+#: src/lib/configwidgetslib/impage.cpp:454
+msgid "New Group"
+msgstr "Nouveau groupe"
+
+#: src/lib/configwidgetslib/impage.cpp:454
+msgid "Group Name:"
+msgstr "Nom du groupe :"
+
+#: src/lib/configwidgetslib/layoutselector.cpp:55
+msgid "&Preview"
+msgstr ""
+
+#: src/lib/configwidgetslib/layoutselector.cpp:83
 msgid "&Clear"
 msgstr "&Effacer"
 
-#: src/configtool/mainwindow.cpp:70
-msgid "&Close"
-msgstr "&Fermer"
+#. i18n: file: src/lib/configwidgetslib/impage.ui:236
+#. i18n: ectx: property (toolTip), widget (QToolButton, configureButton)
+#. i18n: file: src/lib/configwidgetslib/impage.ui:239
+#. i18n: ectx: property (text), widget (QToolButton, configureButton)
+#: src/lib/configwidgetslib/addonselector.cpp:190
+#: src/lib/configwidgetslib/optionwidget.cpp:486 rc.cpp:81 rc.cpp:84
+#, kde-format
+msgid "Configure"
+msgstr "Configurer"
 
-#: src/migrator/app/taskpage.cpp:226
-msgid "&Next >"
-msgstr "&Suivant >"
+#: src/lib/configwidgetslib/addonselector.cpp:310
+msgid "Advanced options"
+msgstr "Options avancées"
 
-#: src/configtool/mainwindow.cpp:69
-#: src/lib/configwidgetslib/configwidget.cpp:237
-#: src/lib/configwidgetslib/fontbutton.cpp:47
-#: src/lib/configwidgetslib/layoutselector.cpp:73
-#: src/lib/configwidgetslib/optionwidget.cpp:594
-msgid "&OK"
-msgstr "&OK"
-
-#: src/configtool/mainwindow.cpp:71
-msgid "&Reset"
-msgstr "&Réinitialiser"
+#: src/lib/configwidgetslib/addonselector.cpp:311
+msgid ""
+"The feature of enabling/disabling addons is only intended for advanced users "
+"who understand the potential implication. Fcitx needs to be restarted to "
+"make the changes to enable/disable to take effect."
+msgstr ""
+"La fonctionnalité d'activation/désactivation d'extension n'est prévue que "
+"pour les utilisateurs expérimentés, qui comprennent les implications "
+"potentielles. Fcitx à besoin d'être redémarré pour que les changements "
+"d'activation/désactivation soient effectifs."
 
 #: src/lib/configwidgetslib/addonselector.cpp:400
 msgctxt "Separator of a comma list"
@@ -109,9 +364,39 @@ msgstr "- Désactiver %1\n"
 msgid "- Disable some features in %1\n"
 msgstr "- Désactiver certaines fonctionnalités dans %1\n"
 
-#: layout/main.cpp:31
-msgid "A general keyboard layout viewer"
-msgstr "Un visualiseur de disposition du clavier général"
+#: src/lib/configwidgetslib/addonselector.cpp:424
+#, kde-format
+msgid ""
+"Disabling %1 will also:\n"
+"%2%3\n"
+"Are you sure you want to disable it?"
+msgstr ""
+"La désactivation de %1 permettra également :\n"
+"%2%3\n"
+"Êtes-vous sûr de vouloir le désactiver ?"
+
+#: src/lib/configwidgetslib/addonselector.cpp:429
+#, kde-format
+msgid "Disable %1"
+msgstr "Désactiver %1"
+
+#: src/lib/configwidgetslib/optionwidget.cpp:533
+#, kde-format
+msgid "%1:"
+msgstr "%1  :"
+
+#: src/lib/configwidgetslib/optionwidget.cpp:655
+msgid "Yes"
+msgstr "Oui"
+
+#: src/lib/configwidgetslib/optionwidget.cpp:655
+msgid "No"
+msgstr "Non"
+
+#: src/lib/configwidgetslib/optionwidget.cpp:693
+#, kde-format
+msgid "[%1]"
+msgstr "[%1]"
 
 #. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:31
 #. i18n: ectx: property (text), widget (QToolButton, addButton)
@@ -127,460 +412,9 @@ msgstr "Un visualiseur de disposition du clavier général"
 msgid "Add"
 msgstr "Ajouter"
 
-#. i18n: file: src/lib/configwidgetslib/impage.ui:66
-#. i18n: ectx: property (toolTip), widget (QToolButton, addGroupButton)
-#: rc.cpp:39
-#, kde-format
-msgid "Add Group"
-msgstr "Ajouter un groupe"
-
-#: src/configtool/mainwindow.cpp:59
-msgid "Addons"
-msgstr "Modules complémentaires"
-
-#: src/lib/configwidgetslib/addonselector.cpp:310
-msgid "Advanced options"
-msgstr "Options avancées"
-
-#: src/migrator/app/progresspage.cpp:44
-msgid "All migration tasks are completed successfully."
-msgstr "Toutes les tâches de migration sont terminées avec succès."
-
-#: src/lib/configlib/layoutprovider.cpp:81
-#: src/lib/configlib/layoutprovider.cpp:83
-msgid "Any language"
-msgstr "N'importe quelle langue"
-
-#: src/configtool/mainwindow.cpp:137
-msgid "Apply configuration changes"
-msgstr "Appliquer les changements de configuration"
-
-#: src/migrator/app/taskpage.cpp:258
-msgid "Asking Fcitx to exit..."
-msgstr "Demande à Fcitx de quitter..."
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:285
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: rc.cpp:93
-#, kde-format
-msgid "Available Input Method:"
-msgstr "Méthodes de saisie disponibles :"
-
-#. i18n: file: src/lib/configwidgetslib/erroroverlay.ui:167
-#. i18n: ectx: property (text), widget (QLabel, textLabel)
-#: rc.cpp:24
-#, kde-format
-msgid "Cannot connect to Fcitx by DBus, is Fcitx running?"
-msgstr ""
-"Impossible de se connecter à Fcitx par DBus, Fcitx est-il en cours "
-"d'exécution  ?"
-
-#: src/configtool/org.fcitx.fcitx5-config-qt.desktop.in:4
-msgid "Change Fcitx 5 Configuration"
-msgstr "Modifier la configuration de Fcitx 5"
-
-#: src/lib/configwidgetslib/impage.cpp:314
-msgid "Change Input method to match layout selection."
-msgstr ""
-"Changer la méthode de saisie pour qu'elle corresponde à la disposition "
-"sélectionnée."
-
-#: src/lib/configwidgetslib/impage.cpp:393
-msgid "Change System layout to match input method selection."
-msgstr ""
-"Changer la disposition du système pour qu'elle corresponde à la méthode "
-"d'entrée sélectionnée."
-
-#: src/migrator/app/taskpage.cpp:272
-msgid "Checking if Fcitx is running..."
-msgstr "Vérifier si Fcitx est en cours d'exécution..."
-
-#: src/migrator/app/taskpage.cpp:260
-msgid "Checking if Fcitx is still running..."
-msgstr "Vérifier si Fcitx est toujours en cours d'exécution..."
-
-#: src/migrator/app/taskpage.cpp:170 src/migrator/app/taskpage.cpp:180
-msgid "Click on an item for more details."
-msgstr "Cliquer sur un élément pour plus de détails."
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:236
-#. i18n: ectx: property (toolTip), widget (QToolButton, configureButton)
-#. i18n: file: src/lib/configwidgetslib/impage.ui:239
-#. i18n: ectx: property (text), widget (QToolButton, configureButton)
-#: src/lib/configwidgetslib/addonselector.cpp:190
-#: src/lib/configwidgetslib/optionwidget.cpp:475 rc.cpp:81 rc.cpp:84
-#, kde-format
-msgid "Configure"
-msgstr "Configurer"
-
-#: src/migrator/lib/renamefile.cpp:28
-msgid "Converter crashed."
-msgstr "Le convertisseur a planté."
-
-#: src/migrator/lib/copydirectory.cpp:114
-#, kde-format
-msgid "Copying file %1 to %2"
-msgstr "Copie du fichier %1 vers %2"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:34
-#. i18n: ectx: property (text), widget (QLabel, label_2)
-#: rc.cpp:33
-#, kde-format
-msgid "Current Input Method:"
-msgstr "Méthode de saisie actuelle :"
-
-#: src/lib/configwidgetslib/impage.cpp:221
-msgid "Current group changed"
-msgstr "Le groupe actuel a changé"
-
-#: src/lib/configlib/layoutmodel.cpp:131
-msgid "Default"
-msgstr "Par défaut"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:82
-#. i18n: ectx: property (toolTip), widget (QToolButton, deleteGroupButton)
-#: rc.cpp:45
-#, kde-format
-msgid "Delete Group"
-msgstr "Supprimer le groupe"
-
-#: src/migrator/lib/copydirectory.cpp:86
-#, kde-format
-msgid "Directory %1 does not exist."
-msgstr "Le répertoire %1 n'existe pas."
-
-#: src/lib/configwidgetslib/addonselector.cpp:429
-#, kde-format
-msgid "Disable %1"
-msgstr "Désactiver %1"
-
-#: src/lib/configwidgetslib/addonselector.cpp:424
-#, kde-format
-msgid ""
-"Disabling %1 will also:\n"
-"%2%3\n"
-"Are you sure you want to disable it?"
-msgstr ""
-"La désactivation de %1 permettra également :\n"
-"%2%3\n"
-"Êtes-vous sûr de vouloir le désactiver ?"
-
-#: src/lib/configwidgetslib/impage.cpp:222
-msgid "Do you want to change group? Changes to current group will be lost!"
-msgstr ""
-"Voulez-vous changer de groupe ? Les modifications apportées au groupe actuel "
-"seront perdues !"
-
-#: src/configtool/mainwindow.cpp:138
-msgid "Do you want to save the changes or discard them?"
-msgstr "Voulez-vous enregistrer les modifications ou les annuler ?"
-
-#. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:79
-#. i18n: ectx: property (text), widget (QToolButton, moveDownButton)
-#. i18n: file: src/lib/configwidgetslib/impage.ui:217
-#. i18n: ectx: property (text), widget (QToolButton, moveDownButton)
-#: rc.cpp:18 rc.cpp:78
-#, kde-format
-msgid "Down"
-msgstr "En bas"
-
-#. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:47
-#. i18n: ectx: property (text), widget (QToolButton, editButton)
-#: rc.cpp:12
-#, kde-format
-msgid "Edit"
-msgstr "Modifier"
-
-#: layout/main.cpp:24
-msgid "Error"
-msgstr "Erreur"
-
-#: src/migrator/lib/copydirectory.cpp:120
-#, kde-format
-msgid "Failed to copy file %1 to %2"
-msgstr "Échec de la copie du fichier %1 vers %2"
-
-#: src/migrator/lib/copydirectory.cpp:93
-#, kde-format
-msgid "Failed to create directory %1."
-msgstr "Échec de création du répertoire %1."
-
-#: src/migrator/lib/configmigrator.cpp:89
-#, kde-format
-msgid "Failed to fetch config for %1"
-msgstr "Échec de récupération de la configuration pour %1"
-
-#: src/migrator/lib/dbuscaller.cpp:21
-msgid "Failed to start DBus Call."
-msgstr "Échec du démarrage de l'appel DBus."
-
-#: src/configtool/org.fcitx.fcitx5-config-qt.desktop.in:2
-msgid "Fcitx 5 Configuration"
-msgstr "Configuration Fcitx 5"
-
-#: src/migrator/app/main.cpp:22
-#: src/migrator/app/org.fcitx.fcitx5-migrator.desktop.in:2
-msgid "Fcitx 5 Migration Wizard"
-msgstr "Assistant de migration Fcitx 5"
-
-#. i18n: file: src/migrator/app/welcomepage.ui:23
-#. i18n: ectx: property (text), widget (KMessageWidget, fcitxNotRunningMessage)
-#. i18n: file: src/migrator/app/taskpage.ui:23
-#. i18n: ectx: property (text), widget (KMessageWidget, fcitxNotRunningMessage)
-#: rc.cpp:126 rc.cpp:135
-#, kde-format
-msgid "Fcitx 5 is not running."
-msgstr "Fcitx 5 n'est pas en cours d'exécution."
-
-#. i18n: file: src/configtool/mainwindow.ui:14
-#. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
-#: src/configtool/main.cpp:22 rc.cpp:3
-#, kde-format
-msgid "Fcitx Configuration"
-msgstr "Configuration Fcitx"
-
-#: src/migrator/app/taskpage.cpp:258
-msgid "Fcitx Exited."
-msgstr "Fcitx a quitté."
-
-#: src/migrator/app/taskpage.cpp:261
-msgid "Fcitx is fully exited."
-msgstr "Fcitx est complètement fermé."
-
-#: src/migrator/app/taskpage.cpp:273
-msgid "Fcitx is started."
-msgstr "Fcitx est démarré."
-
-#: src/lib/configwidgetslib/impage.cpp:124
-msgid ""
-"Found updates to fcitx installation. Do you want to check for new input "
-"methods with loaded addons? For Flatpak version of Fcitx, it is required to "
-"restart fcitx to load newly installed/updated addons. To do this, you may "
-"need to logout or restart your computer."
-msgstr ""
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:20
-#. i18n: ectx: property (text), widget (KMessageWidget, checkUpdateMessage)
-#: rc.cpp:30
-#, kde-format
-msgid ""
-"Found updates to fcitx installation. Do you want to check for newly "
-"installed input methods and addons? To update already loaded addons, fcitx "
-"would need to be restarted."
-msgstr ""
-"Mises à jour trouvées pour l'installation de fcitx. Voulez-vous vérifier les "
-"méthodes de saisie et les extensions nouvellement installés ? fcitx doit "
-"être redémarré pour mettre à jour les extensions déjà chargées,"
-
-#: src/lib/configlib/addonmodel.cpp:36
-msgid "Frontend"
-msgstr "Frontal"
-
-#. namespace
-#: src/migrator/global/globalconfigmigrator.cpp:50
-msgid "Global Config"
-msgstr "Configuration globale"
-
-#: src/configtool/mainwindow.cpp:58
-msgid "Global Options"
-msgstr "Options globales"
-
-#: src/migrator/lib/dbuscaller.cpp:29
-#, kde-format
-msgid "Got error: %1 %2"
-msgstr "Erreur : %1 %2"
-
-#: src/lib/configwidgetslib/impage.cpp:454
-msgid "Group Name:"
-msgstr "Nom du groupe :"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:43
-#. i18n: ectx: property (text), widget (QLabel, label_5)
-#: rc.cpp:36
-#, kde-format
-msgid "Group:"
-msgstr "Groupe :"
-
-#: src/migrator/pinyin/pinyinmigrator.cpp:20
-msgid "Import Pinyin dictionary from Fcitx 4"
-msgstr "Importer le dictionnaire Pinyin depuis Fcitx 4"
-
-#: src/migrator/app/org.fcitx.fcitx5-migrator.desktop.in:3
-msgid "Import data from other input method such as Fcitx 4"
-msgstr ""
-"Importer des données à partir d'une autre méthode de saisie telle que Fcitx 4"
-
-#: src/migrator/table/tablemigrator.cpp:44
-msgid "Import table data for installed table from Fcitx 4"
-msgstr ""
-"Importer les données de la table pour la table installée depuis Fcitx 4"
-
-#: src/configtool/mainwindow.cpp:57 src/lib/configlib/addonmodel.cpp:36
-msgid "Input Method"
-msgstr "Méthode de saisie"
-
-#: src/configtool/org.fcitx.fcitx5-config-qt.desktop.in:3
-msgid "Input Method Configuration"
-msgstr "Configuration de la méthode de saisie"
-
-#: layout/main.cpp:35
-msgid "Keyboard <layout>"
-msgstr "Clavier <layout>"
-
-#: layout/main.cpp:54
-msgid "Keyboard Layout viewer"
-msgstr "Visionneuse de disposition de clavier"
-
-#: layout/main.cpp:34
-msgid "Keyboard layout <group> (0-3)"
-msgstr "Disposition du clavier<group> (0-3)"
-
-#: layout/main.cpp:36
-msgid "Keyboard layout <variant>"
-msgstr "Disposition du clavier <variant>"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:97
-#. i18n: ectx: property (toolTip), widget (QPushButton, defaultLayoutButton)
-#: rc.cpp:51
-#, kde-format
-msgid "Keyboard layout to use when no input method active"
-msgstr ""
-"Disposition du clavier à utiliser lorsqu'aucune méthode de saisie n'est "
-"active"
-
-#: layout/kbd-layout-viewer5.desktop.in:6
-msgid "Keyboard layout viewer"
-msgstr "Visionneuse de disposition de clavier"
-
-#. namespace
-#: src/migrator/kkc/kkcmigrator.cpp:39
-msgid "Kkc"
-msgstr "Kkc"
-
-#. i18n: file: src/lib/configwidgetslib/layoutselector.ui:22
-#. i18n: ectx: property (text), widget (QLabel, label_3)
-#: rc.cpp:105
-#, kde-format
-msgid "Language:"
-msgstr "Langue :"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:261
-#. i18n: ectx: property (text), widget (QToolButton, layoutButton)
-#: rc.cpp:90
-#, kde-format
-msgid "Layout"
-msgstr "Disposition"
-
-#. i18n: file: src/lib/configwidgetslib/layoutselector.ui:45
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: rc.cpp:108
-#, kde-format
-msgid "Layout:"
-msgstr "Disposition :"
-
-#: src/lib/configlib/addonmodel.cpp:36
-msgid "Loader"
-msgstr "Chargeur"
-
-#. i18n: file: src/migrator/app/welcomepage.ui:17
-#. i18n: ectx: property (title), widget (QWizardPage, WelcomePage)
-#: rc.cpp:123
-#, kde-format
-msgid "Migrate Data from Fcitx 4"
-msgstr "Migrer les données depuis Fcitx 4"
-
-#: src/migrator/kkc/kkcmigrator.cpp:42
-msgid "Migrate Kkc dictionary from Fcitx 4"
-msgstr "Migrer le dictionnaire Kkc depuis Fcitx 4"
-
-#: src/migrator/rime/rimemigrator.cpp:41
-msgid ""
-"Migrate Rime dictionary from Fcitx 4. Notice: this will remove all the "
-"existing data."
-msgstr ""
-"Migrer le dictionnaire Rime de Fcitx 4. Remarque : cela supprimera toutes "
-"les données existantes."
-
-#: src/migrator/skk/skkmigrator.cpp:43
-msgid "Migrate Skk dictionary from Fcitx 4"
-msgstr "Migrer le dictionnaire Skk depuis Fcitx 4"
-
-#: src/migrator/global/globalconfigmigrator.cpp:53
-msgid "Migrate global key option from Fcitx 4"
-msgstr "Option de migration de clé globale depuis Fcitx 4"
-
-#: src/migrator/kkc/kkcmigrator.cpp:77
-msgid "Migrating Kkc rule option..."
-msgstr "Migration de l'option de règle Kkc..."
-
-#: src/migrator/pinyin/pinyinmigrator.cpp:36
-msgid "Migrating Pinyin data..."
-msgstr "Migration des données Pinyin..."
-
-#: src/migrator/skk/skkmigrator.cpp:78
-msgid "Migrating Skk rule option..."
-msgstr "Migration de l'option de règle Skk..."
-
-#: src/migrator/global/globalconfigmigrator.cpp:95
-msgid "Migrating global hotkey key option..."
-msgstr "Migration de l'option de touche de raccourci globale..."
-
-#: src/migrator/app/mainwindow.cpp:23
-msgid "Migration Tool"
-msgstr "Outil de migration"
-
-#: src/lib/configlib/addonmodel.cpp:37
-msgid "Module"
-msgstr "Module"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:214
-#. i18n: ectx: property (toolTip), widget (QToolButton, moveDownButton)
-#: rc.cpp:75
-#, kde-format
-msgid "Move Down"
-msgstr "Déplacer vers le bas"
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:189
-#. i18n: ectx: property (toolTip), widget (QToolButton, moveUpButton)
-#: rc.cpp:69
-#, kde-format
-msgid "Move Up"
-msgstr "Déplacer vers le haut"
-
-#: src/lib/configlib/model.cpp:34
-msgid "Multilingual"
-msgstr "Multilingue"
-
-#: src/lib/configwidgetslib/impage.cpp:454
-msgid "New Group"
-msgstr "Nouveau groupe"
-
-#: src/lib/configwidgetslib/optionwidget.cpp:627
-msgid "No"
-msgstr "Non"
-
-#: src/migrator/app/taskpage.cpp:183
-msgid "No available options."
-msgstr "Aucune option disponible."
-
-#: src/migrator/app/progresspage.cpp:49
-msgid "One of the task is failed. Terminating the migration."
-msgstr "L'une des tâches a échoué. Arrêt de la migration."
-
-#. i18n: file: src/lib/configwidgetslib/impage.ui:324
-#. i18n: ectx: property (text), widget (QCheckBox, onlyCurrentLanguageCheckBox)
-#: rc.cpp:99
-#, kde-format
-msgid "Only &Show Current Language"
-msgstr "&Afficher uniquement la langue actuelle"
-
-#: src/migrator/pinyin/pinyinmigrator.cpp:17
-msgid "Pinyin"
-msgstr "Pinyin"
-
-#: src/migrator/pinyin/pinyinmigrator.cpp:37
-msgid "Pinyin data is migrated."
-msgstr "Les données Pinyin sont migrées."
+#: src/lib/configwidgetslib/keylistwidget.cpp:56
+msgid "Set to Void Symbol"
+msgstr "Définir le symbole joker"
 
 #. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:95
 #. i18n: ectx: property (text), widget (QToolButton, removeButton)
@@ -596,21 +430,265 @@ msgstr "Les données Pinyin sont migrées."
 msgid "Remove"
 msgstr "Supprimer"
 
-#. Restart action is the last action, so we can just remove/add without
-#. "ïnsert".
-#: src/lib/configwidgetslib/impage.cpp:137
-msgid "Restart"
-msgstr "Redémarrer"
+#. namespace
+#: src/migrator/global/globalconfigmigrator.cpp:50
+msgid "Global Config"
+msgstr "Configuration globale"
 
-#: src/configtool/mainwindow.cpp:73
-#: src/lib/configwidgetslib/configwidget.cpp:240
-msgid "Restore &Defaults"
-msgstr "Restaurer les &défauts"
+#: src/migrator/global/globalconfigmigrator.cpp:53
+msgid "Migrate global key option from Fcitx 4"
+msgstr "Option de migration de clé globale depuis Fcitx 4"
+
+#: src/migrator/global/globalconfigmigrator.cpp:95
+msgid "Migrating global hotkey key option..."
+msgstr "Migration de l'option de touche de raccourci globale..."
+
+#. namespace
+#: src/migrator/skk/skkmigrator.cpp:40
+msgid "Skk"
+msgstr "Skk"
+
+#: src/migrator/skk/skkmigrator.cpp:43
+msgid "Migrate Skk dictionary from Fcitx 4"
+msgstr "Migrer le dictionnaire Skk depuis Fcitx 4"
+
+#: src/migrator/skk/skkmigrator.cpp:78
+msgid "Migrating Skk rule option..."
+msgstr "Migration de l'option de règle Skk..."
 
 #. namespace
 #: src/migrator/rime/rimemigrator.cpp:38
 msgid "Rime"
 msgstr "Rime"
+
+#: src/migrator/rime/rimemigrator.cpp:41
+msgid ""
+"Migrate Rime dictionary from Fcitx 4. Notice: this will remove all the "
+"existing data."
+msgstr ""
+"Migrer le dictionnaire Rime de Fcitx 4. Remarque : cela supprimera toutes "
+"les données existantes."
+
+#: src/migrator/app/progresspage.cpp:44
+msgid "All migration tasks are completed successfully."
+msgstr "Toutes les tâches de migration sont terminées avec succès."
+
+#: src/migrator/app/progresspage.cpp:49
+msgid "One of the task is failed. Terminating the migration."
+msgstr "L'une des tâches a échoué. Arrêt de la migration."
+
+#: src/migrator/app/mainwindow.cpp:23
+msgid "Migration Tool"
+msgstr "Outil de migration"
+
+#: src/migrator/app/taskpage.cpp:170 src/migrator/app/taskpage.cpp:180
+msgid "Click on an item for more details."
+msgstr "Cliquer sur un élément pour plus de détails."
+
+#: src/migrator/app/taskpage.cpp:183
+msgid "No available options."
+msgstr "Aucune option disponible."
+
+#: src/migrator/app/taskpage.cpp:226
+msgid "&Next >"
+msgstr "&Suivant >"
+
+#: src/migrator/app/taskpage.cpp:258
+msgid "Asking Fcitx to exit..."
+msgstr "Demande à Fcitx de quitter..."
+
+#: src/migrator/app/taskpage.cpp:258
+msgid "Fcitx Exited."
+msgstr "Fcitx a quitté."
+
+#: src/migrator/app/taskpage.cpp:260
+msgid "Checking if Fcitx is still running..."
+msgstr "Vérifier si Fcitx est toujours en cours d'exécution..."
+
+#: src/migrator/app/taskpage.cpp:261
+msgid "Fcitx is fully exited."
+msgstr "Fcitx est complètement fermé."
+
+#: src/migrator/app/taskpage.cpp:272
+msgid "Checking if Fcitx is running..."
+msgstr "Vérifier si Fcitx est en cours d'exécution..."
+
+#: src/migrator/app/taskpage.cpp:273
+msgid "Fcitx is started."
+msgstr "Fcitx est démarré."
+
+#: src/migrator/app/main.cpp:22
+#: src/migrator/app/org.fcitx.fcitx5-migrator.desktop.in:2
+msgid "Fcitx 5 Migration Wizard"
+msgstr "Assistant de migration Fcitx 5"
+
+#: src/migrator/lib/configmigrator.cpp:89
+#, kde-format
+msgid "Failed to fetch config for %1"
+msgstr "Échec de récupération de la configuration pour %1"
+
+#: src/migrator/lib/dbuswatcher.cpp:33
+#, kde-format
+msgid "Service %1 still present on DBus."
+msgstr "Le service %1 est toujours présent sur DBus."
+
+#: src/migrator/lib/dbuswatcher.cpp:37
+#, kde-format
+msgid "Service %1 does not present on DBus."
+msgstr "Le service %1 n'est pas présent sur DBus."
+
+#: src/migrator/lib/processrunner.cpp:66
+#, kde-format
+msgid "%1 crashed."
+msgstr "%1 a planté."
+
+#: src/migrator/lib/processrunner.cpp:73
+#, kde-format
+msgid "%1 failed to start."
+msgstr "%1 n'a pas pu démarrer."
+
+#: src/migrator/lib/renamefile.cpp:28
+msgid "Converter crashed."
+msgstr "Le convertisseur a planté."
+
+#: src/migrator/lib/copydirectory.cpp:86
+#, kde-format
+msgid "Directory %1 does not exist."
+msgstr "Le répertoire %1 n'existe pas."
+
+#: src/migrator/lib/copydirectory.cpp:93
+#, kde-format
+msgid "Failed to create directory %1."
+msgstr "Échec de création du répertoire %1."
+
+#: src/migrator/lib/copydirectory.cpp:114
+#, kde-format
+msgid "Copying file %1 to %2"
+msgstr "Copie du fichier %1 vers %2"
+
+#: src/migrator/lib/copydirectory.cpp:120
+#, kde-format
+msgid "Failed to copy file %1 to %2"
+msgstr "Échec de la copie du fichier %1 vers %2"
+
+#: src/migrator/lib/dbuscaller.cpp:21
+msgid "Failed to start DBus Call."
+msgstr "Échec du démarrage de l'appel DBus."
+
+#: src/migrator/lib/dbuscaller.cpp:29
+#, kde-format
+msgid "Got error: %1 %2"
+msgstr "Erreur : %1 %2"
+
+#. namespace
+#: src/migrator/kkc/kkcmigrator.cpp:39
+msgid "Kkc"
+msgstr "Kkc"
+
+#: src/migrator/kkc/kkcmigrator.cpp:42
+msgid "Migrate Kkc dictionary from Fcitx 4"
+msgstr "Migrer le dictionnaire Kkc depuis Fcitx 4"
+
+#: src/migrator/kkc/kkcmigrator.cpp:77
+msgid "Migrating Kkc rule option..."
+msgstr "Migration de l'option de règle Kkc..."
+
+#. namespace
+#: src/migrator/table/tablemigrator.cpp:41
+msgid "Table"
+msgstr "Table"
+
+#: src/migrator/table/tablemigrator.cpp:44
+msgid "Import table data for installed table from Fcitx 4"
+msgstr ""
+"Importer les données de la table pour la table installée depuis Fcitx 4"
+
+#: src/migrator/table/tablemigrator.cpp:66
+#, kde-format
+msgid "Try to Migrating table file: %1 ..."
+msgstr "Essayez de migrer le fichier de table : %1..."
+
+#: src/migrator/pinyin/pinyinmigrator.cpp:17
+msgid "Pinyin"
+msgstr "Pinyin"
+
+#: src/migrator/pinyin/pinyinmigrator.cpp:20
+msgid "Import Pinyin dictionary from Fcitx 4"
+msgstr "Importer le dictionnaire Pinyin depuis Fcitx 4"
+
+#: src/migrator/pinyin/pinyinmigrator.cpp:36
+msgid "Migrating Pinyin data..."
+msgstr "Migration des données Pinyin..."
+
+#: src/migrator/pinyin/pinyinmigrator.cpp:37
+msgid "Pinyin data is migrated."
+msgstr "Les données Pinyin sont migrées."
+
+#: layout/kbd-layout-viewer5.desktop.in:6
+msgid "Keyboard layout viewer"
+msgstr "Visionneuse de disposition de clavier"
+
+#: layout/kbd-layout-viewer5.desktop.in:7
+msgid "View keyboard layout"
+msgstr "Afficher la disposition du clavier"
+
+#: src/configtool/org.fcitx.fcitx5-config-qt.desktop.in:2
+msgid "Fcitx 5 Configuration"
+msgstr "Configuration Fcitx 5"
+
+#: src/configtool/org.fcitx.fcitx5-config-qt.desktop.in:3
+msgid "Input Method Configuration"
+msgstr "Configuration de la méthode de saisie"
+
+#: src/configtool/org.fcitx.fcitx5-config-qt.desktop.in:4
+msgid "Change Fcitx 5 Configuration"
+msgstr "Modifier la configuration de Fcitx 5"
+
+#: src/migrator/app/org.fcitx.fcitx5-migrator.desktop.in:3
+msgid "Import data from other input method such as Fcitx 4"
+msgstr ""
+"Importer des données à partir d'une autre méthode de saisie telle que Fcitx 4"
+
+#. i18n: file: src/lib/configwidgetslib/fontbutton.ui:48
+#. i18n: ectx: property (text), widget (QPushButton, fontSelectButton)
+#: rc.cpp:6
+#, kde-format
+msgid "Select &Font..."
+msgstr "Sélectionner la &police..."
+
+#. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:47
+#. i18n: ectx: property (text), widget (QToolButton, editButton)
+#: rc.cpp:12
+#, kde-format
+msgid "Edit"
+msgstr "Modifier"
+
+#. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:63
+#. i18n: ectx: property (text), widget (QToolButton, moveUpButton)
+#. i18n: file: src/lib/configwidgetslib/impage.ui:192
+#. i18n: ectx: property (text), widget (QToolButton, moveUpButton)
+#: rc.cpp:15 rc.cpp:72
+#, kde-format
+msgid "Up"
+msgstr "Haut"
+
+#. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:79
+#. i18n: ectx: property (text), widget (QToolButton, moveDownButton)
+#. i18n: file: src/lib/configwidgetslib/impage.ui:217
+#. i18n: ectx: property (text), widget (QToolButton, moveDownButton)
+#: rc.cpp:18 rc.cpp:78
+#, kde-format
+msgid "Down"
+msgstr "En bas"
+
+#. i18n: file: src/lib/configwidgetslib/erroroverlay.ui:167
+#. i18n: ectx: property (text), widget (QLabel, textLabel)
+#: rc.cpp:24
+#, kde-format
+msgid "Cannot connect to Fcitx by DBus, is Fcitx running?"
+msgstr ""
+"Impossible de se connecter à Fcitx par DBus, Fcitx est-il en cours "
+"d'exécution  ?"
 
 #. i18n: file: src/lib/configwidgetslib/erroroverlay.ui:177
 #. i18n: ectx: property (text), widget (QPushButton, runFcitxButton)
@@ -619,51 +697,55 @@ msgstr "Rime"
 msgid "Run Fcitx 5"
 msgstr "Exécuter Fcitx 5"
 
-#. i18n: file: src/lib/configwidgetslib/addonselector.ui:32
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, lineEdit)
-#: rc.cpp:114
+#. i18n: file: src/lib/configwidgetslib/impage.ui:20
+#. i18n: ectx: property (text), widget (KMessageWidget, checkUpdateMessage)
+#: rc.cpp:30
 #, kde-format
-msgid "Search Addons"
-msgstr "Modules de recherche"
+msgid ""
+"Found updates to fcitx installation. Do you want to check for newly "
+"installed input methods and addons? To update already loaded addons, fcitx "
+"would need to be restarted."
+msgstr ""
+"Mises à jour trouvées pour l'installation de fcitx. Voulez-vous vérifier les "
+"méthodes de saisie et les extensions nouvellement installés ? fcitx doit "
+"être redémarré pour mettre à jour les extensions déjà chargées,"
 
-#. i18n: file: src/lib/configwidgetslib/impage.ui:292
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, filterTextEdit)
-#: rc.cpp:96
+#. i18n: file: src/lib/configwidgetslib/impage.ui:34
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: rc.cpp:33
 #, kde-format
-msgid "Search Input Method"
-msgstr "Rechercher une méthode de saisie"
+msgid "Current Input Method:"
+msgstr "Méthode de saisie actuelle :"
 
-#. i18n: file: src/migrator/app/taskpage.ui:47
-#. i18n: ectx: property (text), widget (QCheckBox, selectAllBox)
-#: rc.cpp:138
+#. i18n: file: src/lib/configwidgetslib/impage.ui:43
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: rc.cpp:36
 #, kde-format
-msgid "Select &All"
-msgstr "Sélectionner &tout"
+msgid "Group:"
+msgstr "Groupe :"
 
-#. i18n: file: src/lib/configwidgetslib/fontbutton.ui:60
-#. i18n: ectx: property (text), widget (QPushButton, fontSelectButton)
-#: rc.cpp:6
+#. i18n: file: src/lib/configwidgetslib/impage.ui:66
+#. i18n: ectx: property (toolTip), widget (QToolButton, addGroupButton)
+#: rc.cpp:39
 #, kde-format
-msgid "Select &Font..."
-msgstr "Sélectionner la &police..."
+msgid "Add Group"
+msgstr "Ajouter un groupe"
 
-#. i18n: file: src/lib/configwidgetslib/impage.ui:258
-#. i18n: ectx: property (toolTip), widget (QToolButton, layoutButton)
-#: src/lib/configwidgetslib/impage.cpp:360 rc.cpp:87
+#. i18n: file: src/lib/configwidgetslib/impage.ui:82
+#. i18n: ectx: property (toolTip), widget (QToolButton, deleteGroupButton)
+#: rc.cpp:45
 #, kde-format
-msgid "Select Layout"
-msgstr "Sélectionner la disposition"
+msgid "Delete Group"
+msgstr "Supprimer le groupe"
 
-#: src/lib/configwidgetslib/impage.cpp:299
-msgid "Select default layout"
-msgstr "Sélectionner la disposition par défaut"
-
-#. i18n: file: src/migrator/app/taskpage.ui:17
-#. i18n: ectx: property (title), widget (QWizardPage, TaskPage)
-#: rc.cpp:132
+#. i18n: file: src/lib/configwidgetslib/impage.ui:97
+#. i18n: ectx: property (toolTip), widget (QPushButton, defaultLayoutButton)
+#: rc.cpp:51
 #, kde-format
-msgid "Select migration tasks"
-msgstr "Sélectionner les tâches de migration"
+msgid "Keyboard layout to use when no input method active"
+msgstr ""
+"Disposition du clavier à utiliser lorsqu'aucune méthode de saisie n'est "
+"active"
 
 #. i18n: file: src/lib/configwidgetslib/impage.ui:100
 #. i18n: ectx: property (text), widget (QPushButton, defaultLayoutButton)
@@ -672,47 +754,47 @@ msgstr "Sélectionner les tâches de migration"
 msgid "Select system keyboard layout"
 msgstr "Sélectionner la disposition du clavier système"
 
-#: src/migrator/lib/dbuswatcher.cpp:37
+#. i18n: file: src/lib/configwidgetslib/impage.ui:189
+#. i18n: ectx: property (toolTip), widget (QToolButton, moveUpButton)
+#: rc.cpp:69
 #, kde-format
-msgid "Service %1 does not present on DBus."
-msgstr "Le service %1 n'est pas présent sur DBus."
+msgid "Move Up"
+msgstr "Déplacer vers le haut"
 
-#: src/migrator/lib/dbuswatcher.cpp:33
+#. i18n: file: src/lib/configwidgetslib/impage.ui:214
+#. i18n: ectx: property (toolTip), widget (QToolButton, moveDownButton)
+#: rc.cpp:75
 #, kde-format
-msgid "Service %1 still present on DBus."
-msgstr "Le service %1 est toujours présent sur DBus."
+msgid "Move Down"
+msgstr "Déplacer vers le bas"
 
-#: src/lib/configwidgetslib/keylistwidget.cpp:56
-msgid "Set to Void Symbol"
-msgstr "Définir le symbole joker"
-
-#. i18n: file: src/lib/configwidgetslib/addonselector.ui:76
-#. i18n: ectx: property (text), widget (QCheckBox, advancedCheckbox)
-#: rc.cpp:117
+#. i18n: file: src/lib/configwidgetslib/impage.ui:261
+#. i18n: ectx: property (text), widget (QToolButton, layoutButton)
+#: rc.cpp:90
 #, kde-format
-msgid "Show &Advanced options"
-msgstr "Afficher les options &avancées"
+msgid "Layout"
+msgstr "Disposition"
 
-#. namespace
-#: src/migrator/skk/skkmigrator.cpp:40
-msgid "Skk"
-msgstr "Skk"
+#. i18n: file: src/lib/configwidgetslib/impage.ui:285
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: rc.cpp:93
+#, kde-format
+msgid "Available Input Method:"
+msgstr "Méthodes de saisie disponibles :"
 
-#. namespace
-#: src/migrator/table/tablemigrator.cpp:41
-msgid "Table"
-msgstr "Table"
+#. i18n: file: src/lib/configwidgetslib/impage.ui:292
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, filterTextEdit)
+#: rc.cpp:96
+#, kde-format
+msgid "Search Input Method"
+msgstr "Rechercher une méthode de saisie"
 
-#: src/lib/configwidgetslib/addonselector.cpp:311
-msgid ""
-"The feature of enabling/disabling addons is only intended for advanced users "
-"who understand the potential implication. Fcitx needs to be restarted to "
-"make the changes to enable/disable to take effect."
-msgstr ""
-"La fonctionnalité d'activation/désactivation d'extension n'est prévue que "
-"pour les utilisateurs expérimentés, qui comprennent les implications "
-"potentielles. Fcitx à besoin d'être redémarré pour que les changements "
-"d'activation/désactivation soient effectifs."
+#. i18n: file: src/lib/configwidgetslib/impage.ui:324
+#. i18n: ectx: property (text), widget (QCheckBox, onlyCurrentLanguageCheckBox)
+#: rc.cpp:99
+#, kde-format
+msgid "Only &Show Current Language"
+msgstr "&Afficher uniquement la langue actuelle"
 
 #. i18n: file: src/lib/configwidgetslib/impage.ui:381
 #. i18n: ectx: property (text), widget (QLabel, infoLabel)
@@ -726,9 +808,63 @@ msgstr ""
 "devez mettre<b> Clavier</b>ou Clavier<b> - <i>nom de la disposition</i></b> "
 "en premier lieu."
 
-#: layout/main.cpp:25
-msgid "This program only works on X11."
-msgstr "Ce programme ne fonctionne que sur X11."
+#. i18n: file: src/lib/configwidgetslib/layoutselector.ui:22
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: rc.cpp:105
+#, kde-format
+msgid "Language:"
+msgstr "Langue :"
+
+#. i18n: file: src/lib/configwidgetslib/layoutselector.ui:45
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: rc.cpp:108
+#, kde-format
+msgid "Layout:"
+msgstr "Disposition :"
+
+#. i18n: file: src/lib/configwidgetslib/layoutselector.ui:62
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: rc.cpp:111
+#, kde-format
+msgid "Variant:"
+msgstr "Variante :"
+
+#. i18n: file: src/lib/configwidgetslib/addonselector.ui:32
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, lineEdit)
+#: rc.cpp:114
+#, kde-format
+msgid "Search Addons"
+msgstr "Modules de recherche"
+
+#. i18n: file: src/lib/configwidgetslib/addonselector.ui:76
+#. i18n: ectx: property (text), widget (QCheckBox, advancedCheckbox)
+#: rc.cpp:117
+#, kde-format
+msgid "Show &Advanced options"
+msgstr "Afficher les options &avancées"
+
+#. i18n: file: src/migrator/app/welcomepage.ui:14
+#. i18n: ectx: property (windowTitle), widget (QWizardPage, WelcomePage)
+#: rc.cpp:120
+#, kde-format
+msgid "WelcomePage"
+msgstr "Page d'accueil"
+
+#. i18n: file: src/migrator/app/welcomepage.ui:17
+#. i18n: ectx: property (title), widget (QWizardPage, WelcomePage)
+#: rc.cpp:123
+#, kde-format
+msgid "Migrate Data from Fcitx 4"
+msgstr "Migrer les données depuis Fcitx 4"
+
+#. i18n: file: src/migrator/app/welcomepage.ui:23
+#. i18n: ectx: property (text), widget (KMessageWidget, fcitxNotRunningMessage)
+#. i18n: file: src/migrator/app/taskpage.ui:23
+#. i18n: ectx: property (text), widget (KMessageWidget, fcitxNotRunningMessage)
+#: rc.cpp:126 rc.cpp:135
+#, kde-format
+msgid "Fcitx 5 is not running."
+msgstr "Fcitx 5 n'est pas en cours d'exécution."
 
 #. i18n: file: src/migrator/app/welcomepage.ui:33
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -741,84 +877,16 @@ msgstr ""
 "Cet assistant vous aidera à migrer les données utilisateur existantes de "
 "Fcitx 4 vers Fcitx 5"
 
-#: src/migrator/table/tablemigrator.cpp:66
+#. i18n: file: src/migrator/app/taskpage.ui:17
+#. i18n: ectx: property (title), widget (QWizardPage, TaskPage)
+#: rc.cpp:132
 #, kde-format
-msgid "Try to Migrating table file: %1 ..."
-msgstr "Essayez de migrer le fichier de table : %1..."
+msgid "Select migration tasks"
+msgstr "Sélectionner les tâches de migration"
 
-#: src/lib/configlib/addonmodel.cpp:37
-msgid "UI"
-msgstr "Interface Utilisateur"
-
-#: src/lib/configlib/model.cpp:32
-msgid "Unknown"
-msgstr "Inconnu"
-
-#. i18n: file: src/lib/configwidgetslib/listoptionwidget.ui:63
-#. i18n: ectx: property (text), widget (QToolButton, moveUpButton)
-#. i18n: file: src/lib/configwidgetslib/impage.ui:192
-#. i18n: ectx: property (text), widget (QToolButton, moveUpButton)
-#: rc.cpp:15 rc.cpp:72
+#. i18n: file: src/migrator/app/taskpage.ui:47
+#. i18n: ectx: property (text), widget (QCheckBox, selectAllBox)
+#: rc.cpp:138
 #, kde-format
-msgid "Up"
-msgstr "Haut"
-
-#: src/lib/configwidgetslib/impage.cpp:130
-msgid "Update"
-msgstr "Mettre à jour"
-
-#. i18n: file: src/lib/configwidgetslib/layoutselector.ui:62
-#. i18n: ectx: property (text), widget (QLabel, label_2)
-#: rc.cpp:111
-#, kde-format
-msgid "Variant:"
-msgstr "Variante :"
-
-#: layout/kbd-layout-viewer5.desktop.in:7
-msgid "View keyboard layout"
-msgstr "Afficher la disposition du clavier"
-
-#. i18n: file: src/migrator/app/welcomepage.ui:14
-#. i18n: ectx: property (windowTitle), widget (QWizardPage, WelcomePage)
-#: rc.cpp:120
-#, kde-format
-msgid "WelcomePage"
-msgstr "Page d'accueil"
-
-#: src/lib/configwidgetslib/optionwidget.cpp:627
-msgid "Yes"
-msgstr "Oui"
-
-#: src/lib/configwidgetslib/impage.cpp:394
-msgid ""
-"Your currently configured input method does not match your layout, do you "
-"want to change the layout setting?"
-msgstr ""
-"La méthode de saisie actuellement configurée ne correspond pas à votre "
-"disposition, voulez-vous modifier le paramètre de la disposition ?"
-
-#: src/lib/configwidgetslib/impage.cpp:315
-msgid ""
-"Your currently configured input method does not match your selected layout, "
-"do you want to add the corresponding input method for the layout?"
-msgstr ""
-"La méthode de saisie actuellement configurée ne correspond pas à la "
-"disposition sélectionnée, voulez-vous ajouter la méthode de saisie "
-"correspondante à la disposition ?"
-
-#: src/lib/configwidgetslib/optionwidget.cpp:662
-#, kde-format
-msgid "[%1]"
-msgstr "[%1]"
-
-#: layout/main.cpp:34
-msgid "group"
-msgstr "groupe"
-
-#: layout/main.cpp:35
-msgid "layout"
-msgstr "disposition"
-
-#: layout/main.cpp:36
-msgid "variant"
-msgstr "variante"
+msgid "Select &All"
+msgstr "Sélectionner &tout"

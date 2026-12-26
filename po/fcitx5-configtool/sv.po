@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-21 20:24+0000\n"
+"POT-Creation-Date: 2026-12-26 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -19,45 +19,116 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: layout/main.cpp:24
-msgid "Error"
-msgstr "Fel"
-
-#: layout/main.cpp:25
-msgid "This program only works on X11."
-msgstr "Det här programmet fungerar endast på X11."
-
-#: layout/main.cpp:31
+#: layout/layoutviewerapp.cpp:40
 msgid "A general keyboard layout viewer"
 msgstr "En allmän visare för tangentbordslayouter"
 
-#: layout/main.cpp:34
+#: layout/layoutviewerapp.cpp:43
 msgid "Keyboard layout <group> (0-3)"
 msgstr "Tangentbordslayoutens <group> (0–3)"
 
-#: layout/main.cpp:34
+#: layout/layoutviewerapp.cpp:43
 msgid "group"
 msgstr "grupp"
 
-#: layout/main.cpp:35
+#: layout/layoutviewerapp.cpp:44
 msgid "Keyboard <layout>"
 msgstr "Tangentbordets <layout>"
 
-#: layout/main.cpp:35
+#: layout/layoutviewerapp.cpp:44
 msgid "layout"
 msgstr "layout"
 
-#: layout/main.cpp:36
+#: layout/layoutviewerapp.cpp:45
 msgid "Keyboard layout <variant>"
 msgstr "Tangentbordslayoutens <variant>"
 
-#: layout/main.cpp:36
+#: layout/layoutviewerapp.cpp:45
 msgid "variant"
 msgstr "variant"
 
-#: layout/main.cpp:54
+#: layout/layoutviewerapp.cpp:46
+msgid "Keyboard <model>"
+msgstr ""
+
+#: layout/layoutviewerapp.cpp:46
+msgid "model"
+msgstr ""
+
+#: layout/MainWindow.qml:20
+#, kde-format
 msgid "Keyboard Layout viewer"
 msgstr "Visare för tangentbordslayout"
+
+#: layout/MainWindow.qml:56
+#, kde-format
+msgid "Group %1"
+msgstr ""
+
+#: layout/MainWindow.qml:66
+#, kde-format
+msgid "Keyboard Model:"
+msgstr ""
+
+#: layout/MainWindow.qml:137
+#, kde-format
+msgid "Press keys to test the layout."
+msgstr ""
+
+#: layout/MainWindow.qml:138
+#, kde-format
+msgid "Click the keyboard preview to test keys."
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:105
+msgctxt "Keycap label"
+msgid "Ctrl"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:108
+msgctxt "Keycap label"
+msgid "Shift"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:111
+msgctxt "Keycap label"
+msgid "Alt"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:114
+msgctxt "Keycap label"
+msgid "Super"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:117
+msgctxt "Keycap label"
+msgid "Hyper"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:120
+msgctxt "Keycap label"
+msgid "Meta"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:122
+msgctxt "Keycap label"
+msgid "AltGr"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:124
+msgctxt "Keycap label"
+msgid "Level 5"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:126
+msgctxt "Keycap label"
+msgid "Compose"
+msgstr ""
+
+#: layout/keyboardlayoutmodel.cpp:128
+msgctxt "Keycap label"
+msgid "Esc"
+msgstr ""
 
 #: src/configtool/mainwindow.cpp:57 src/lib/configlib/addonmodel.cpp:36
 msgid "Input Method"
@@ -78,7 +149,7 @@ msgstr "&Verkställ"
 #: src/configtool/mainwindow.cpp:69
 #: src/lib/configwidgetslib/configwidget.cpp:252
 #: src/lib/configwidgetslib/fontbutton.cpp:47
-#: src/lib/configwidgetslib/layoutselector.cpp:73
+#: src/lib/configwidgetslib/layoutselector.cpp:82
 #: src/lib/configwidgetslib/optionwidget.cpp:620
 msgid "&OK"
 msgstr "&OK"
@@ -240,7 +311,11 @@ msgstr "Ny grupp"
 msgid "Group Name:"
 msgstr "Gruppnamn:"
 
-#: src/lib/configwidgetslib/layoutselector.cpp:74
+#: src/lib/configwidgetslib/layoutselector.cpp:55
+msgid "&Preview"
+msgstr ""
+
+#: src/lib/configwidgetslib/layoutselector.cpp:83
 msgid "&Clear"
 msgstr "&Rensa"
 
