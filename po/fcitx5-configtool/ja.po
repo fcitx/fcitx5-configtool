@@ -6,15 +6,15 @@
 # Xuetian Weng <wengxt@gmail.com>, 2017
 # ABE Tsunehiko, 2017
 # Takuro Onoue <kusanaginoturugi@gmail.com>, 2020
-# UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2025
+# UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2026
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-26 20:24+0000\n"
+"POT-Creation-Date: 2026-12-27 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
-"Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2025\n"
+"Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/fcitx/teams/12005/ja/)\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
@@ -52,11 +52,11 @@ msgstr "バリアント"
 
 #: layout/layoutviewerapp.cpp:46
 msgid "Keyboard <model>"
-msgstr ""
+msgstr "キーボード <model>"
 
 #: layout/layoutviewerapp.cpp:46
 msgid "model"
-msgstr ""
+msgstr "モデル"
 
 #: layout/MainWindow.qml:20
 #, kde-format
@@ -66,72 +66,72 @@ msgstr "キーボードレイアウトビューアー"
 #: layout/MainWindow.qml:56
 #, kde-format
 msgid "Group %1"
-msgstr ""
+msgstr "グループ %1"
 
 #: layout/MainWindow.qml:66
 #, kde-format
 msgid "Keyboard Model:"
-msgstr ""
+msgstr "キーボードモデル:"
 
 #: layout/MainWindow.qml:137
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr ""
+msgstr "キーを押してレイアウトをテストしてください。"
 
 #: layout/MainWindow.qml:138
 #, kde-format
 msgid "Click the keyboard preview to test keys."
-msgstr ""
+msgstr "キーボードのプレビューをクリックして、キーをテストしてください。"
 
 #: layout/keyboardlayoutmodel.cpp:105
 msgctxt "Keycap label"
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl"
 
 #: layout/keyboardlayoutmodel.cpp:108
 msgctxt "Keycap label"
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #: layout/keyboardlayoutmodel.cpp:111
 msgctxt "Keycap label"
 msgid "Alt"
-msgstr ""
+msgstr "Alt"
 
 #: layout/keyboardlayoutmodel.cpp:114
 msgctxt "Keycap label"
 msgid "Super"
-msgstr ""
+msgstr "Super"
 
 #: layout/keyboardlayoutmodel.cpp:117
 msgctxt "Keycap label"
 msgid "Hyper"
-msgstr ""
+msgstr "Hyper"
 
 #: layout/keyboardlayoutmodel.cpp:120
 msgctxt "Keycap label"
 msgid "Meta"
-msgstr ""
+msgstr "Meta"
 
 #: layout/keyboardlayoutmodel.cpp:122
 msgctxt "Keycap label"
 msgid "AltGr"
-msgstr ""
+msgstr "AltGr"
 
 #: layout/keyboardlayoutmodel.cpp:124
 msgctxt "Keycap label"
 msgid "Level 5"
-msgstr ""
+msgstr "Level 5"
 
 #: layout/keyboardlayoutmodel.cpp:126
 msgctxt "Keycap label"
 msgid "Compose"
-msgstr ""
+msgstr "Compose"
 
 #: layout/keyboardlayoutmodel.cpp:128
 msgctxt "Keycap label"
 msgid "Esc"
-msgstr ""
+msgstr "Esc"
 
 #: src/configtool/mainwindow.cpp:57 src/lib/configlib/addonmodel.cpp:36
 msgid "Input Method"
@@ -153,7 +153,7 @@ msgstr "適用(&A)"
 #: src/lib/configwidgetslib/configwidget.cpp:252
 #: src/lib/configwidgetslib/fontbutton.cpp:47
 #: src/lib/configwidgetslib/layoutselector.cpp:82
-#: src/lib/configwidgetslib/optionwidget.cpp:620
+#: src/lib/configwidgetslib/optionwidget.cpp:637
 msgid "&OK"
 msgstr "&OK"
 
@@ -236,7 +236,7 @@ msgstr "UI"
 
 #: src/lib/configwidgetslib/configwidget.cpp:253
 #: src/lib/configwidgetslib/fontbutton.cpp:48
-#: src/lib/configwidgetslib/optionwidget.cpp:621
+#: src/lib/configwidgetslib/optionwidget.cpp:638
 msgid "&Cancel"
 msgstr "キャンセル(&C)"
 
@@ -316,7 +316,7 @@ msgstr "グループ名:"
 
 #: src/lib/configwidgetslib/layoutselector.cpp:55
 msgid "&Preview"
-msgstr ""
+msgstr "プレビュー(&P)"
 
 #: src/lib/configwidgetslib/layoutselector.cpp:83
 msgid "&Clear"
@@ -327,7 +327,7 @@ msgstr "クリア(&C)"
 #. i18n: file: src/lib/configwidgetslib/impage.ui:239
 #. i18n: ectx: property (text), widget (QToolButton, configureButton)
 #: src/lib/configwidgetslib/addonselector.cpp:190
-#: src/lib/configwidgetslib/optionwidget.cpp:486 rc.cpp:81 rc.cpp:84
+#: src/lib/configwidgetslib/optionwidget.cpp:503 rc.cpp:81 rc.cpp:84
 #, kde-format
 msgid "Configure"
 msgstr "設定"
@@ -377,20 +377,24 @@ msgstr ""
 msgid "Disable %1"
 msgstr "%1 を無効にする"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:533
+#: src/lib/configwidgetslib/optionwidget.cpp:117
+msgid "Invalid regular expression"
+msgstr ""
+
+#: src/lib/configwidgetslib/optionwidget.cpp:550
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:655
+#: src/lib/configwidgetslib/optionwidget.cpp:672
 msgid "Yes"
 msgstr "はい"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:655
+#: src/lib/configwidgetslib/optionwidget.cpp:672
 msgid "No"
 msgstr "いいえ"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:693
+#: src/lib/configwidgetslib/optionwidget.cpp:710
 #, kde-format
 msgid "[%1]"
 msgstr "[%1]"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-26 20:24+0000\n"
+"POT-Creation-Date: 2026-12-27 20:24+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -43,6 +43,11 @@ msgstr ""
 #: src/kcm/ui/ListOption.qml:192 src/kcm/ui/AddIMPage.qml:41
 #, kde-format
 msgid "Add"
+msgstr ""
+
+#: src/kcm/ui/StringOption.qml:44
+#, kde-format
+msgid "Invalid regular expression"
 msgstr ""
 
 #: src/kcm/ui/AddonPage.qml:18

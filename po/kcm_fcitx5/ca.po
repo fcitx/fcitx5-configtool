@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-26 20:24+0000\n"
+"POT-Creation-Date: 2026-12-27 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Xuetian Weng <wengxt@gmail.com>, 2026\n"
 "Language-Team: Catalan (https://app.transifex.com/fcitx/teams/12005/ca/)\n"
@@ -47,6 +47,11 @@ msgstr ""
 #: src/kcm/ui/ListOption.qml:192 src/kcm/ui/AddIMPage.qml:41
 #, kde-format
 msgid "Add"
+msgstr ""
+
+#: src/kcm/ui/StringOption.qml:44
+#, kde-format
+msgid "Invalid regular expression"
 msgstr ""
 
 #: src/kcm/ui/AddonPage.qml:18

@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-26 20:24+0000\n"
+"POT-Creation-Date: 2026-12-27 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
 "Last-Translator: Kisaragi Hiu <flyingfeather1501@gmail.com>, 2024\n"
 "Language-Team: Chinese (Taiwan) (https://app.transifex.com/fcitx/teams/12005/"
@@ -159,7 +159,7 @@ msgstr "套用(&A)"
 #: src/lib/configwidgetslib/configwidget.cpp:252
 #: src/lib/configwidgetslib/fontbutton.cpp:47
 #: src/lib/configwidgetslib/layoutselector.cpp:82
-#: src/lib/configwidgetslib/optionwidget.cpp:620
+#: src/lib/configwidgetslib/optionwidget.cpp:637
 msgid "&OK"
 msgstr "確定(&O)"
 
@@ -242,7 +242,7 @@ msgstr "使用者介面"
 
 #: src/lib/configwidgetslib/configwidget.cpp:253
 #: src/lib/configwidgetslib/fontbutton.cpp:48
-#: src/lib/configwidgetslib/optionwidget.cpp:621
+#: src/lib/configwidgetslib/optionwidget.cpp:638
 msgid "&Cancel"
 msgstr "取消(&C)"
 
@@ -324,7 +324,7 @@ msgstr "清除(&C)"
 #. i18n: file: src/lib/configwidgetslib/impage.ui:239
 #. i18n: ectx: property (text), widget (QToolButton, configureButton)
 #: src/lib/configwidgetslib/addonselector.cpp:190
-#: src/lib/configwidgetslib/optionwidget.cpp:486 rc.cpp:81 rc.cpp:84
+#: src/lib/configwidgetslib/optionwidget.cpp:503 rc.cpp:81 rc.cpp:84
 #, kde-format
 msgid "Configure"
 msgstr "設定"
@@ -373,20 +373,24 @@ msgstr ""
 msgid "Disable %1"
 msgstr "停用 %1"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:533
+#: src/lib/configwidgetslib/optionwidget.cpp:117
+msgid "Invalid regular expression"
+msgstr ""
+
+#: src/lib/configwidgetslib/optionwidget.cpp:550
 #, kde-format
 msgid "%1:"
 msgstr "%1："
 
-#: src/lib/configwidgetslib/optionwidget.cpp:655
+#: src/lib/configwidgetslib/optionwidget.cpp:672
 msgid "Yes"
 msgstr "確定"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:655
+#: src/lib/configwidgetslib/optionwidget.cpp:672
 msgid "No"
 msgstr "取消"
 
-#: src/lib/configwidgetslib/optionwidget.cpp:693
+#: src/lib/configwidgetslib/optionwidget.cpp:710
 #, kde-format
 msgid "[%1]"
 msgstr "[%1]"

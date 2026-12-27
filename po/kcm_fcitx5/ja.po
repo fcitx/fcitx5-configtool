@@ -3,16 +3,16 @@
 # This file is distributed under the same license as the kcm_fcitx5 package.
 #
 # Translators:
-# UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2025
 # Xuetian Weng <wengxt@gmail.com>, 2026
+# UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2026
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-26 20:24+0000\n"
+"POT-Creation-Date: 2026-12-27 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
-"Last-Translator: Xuetian Weng <wengxt@gmail.com>, 2026\n"
+"Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/fcitx/teams/12005/ja/)\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
@@ -49,6 +49,11 @@ msgstr "削除"
 #, kde-format
 msgid "Add"
 msgstr "追加"
+
+#: src/kcm/ui/StringOption.qml:44
+#, kde-format
+msgid "Invalid regular expression"
+msgstr ""
 
 #: src/kcm/ui/AddonPage.qml:18
 #, kde-format
@@ -300,12 +305,12 @@ msgstr "バリアント:"
 #: src/kcm/ui/SelectLayoutSheet.qml:162
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr ""
+msgstr "キーを押してレイアウトをテストしてください。"
 
 #: src/kcm/ui/SelectLayoutSheet.qml:163
 #, kde-format
 msgid "Click the keyboard preview to test keys."
-msgstr ""
+msgstr "キーボードのプレビューをクリックして、キーをテストしてください。"
 
 #: src/kcm/ui/SelectLayoutSheet.qml:174
 #, kde-format
