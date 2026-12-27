@@ -8,6 +8,7 @@ add_library(configlib STATIC
     font.cpp
     layoutmodel.cpp
     layoutprovider.cpp
+    regexvalidator.cpp
 )
 set_target_properties(configlib PROPERTIES
     POSITION_INDEPENDENT_CODE TRUE
@@ -18,7 +19,7 @@ set_target_properties(configlib PROPERTIES
 target_include_directories(configlib INTERFACE ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_BINARY_DIR})
 target_link_libraries(configlib
     Qt${QT_MAJOR_VERSION}::Core Qt${QT_MAJOR_VERSION}::Gui Fcitx5Qt${QT_MAJOR_VERSION}::DBusAddons
-    Fcitx5::Core Fcitx5::Utils
+    Fcitx5::Core Fcitx5::Config Fcitx5::Utils
     Fcitx5Qt${QT_MAJOR_VERSION}::WidgetsAddons
 )
 

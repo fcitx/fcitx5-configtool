@@ -13,8 +13,10 @@
 #include "keylistwidget.h"
 #include "listoptionwidget.h"
 #include "optionaloptionwidget.h"
+#include "regexvalidator.h"
 #include "varianthelper.h"
 #include <KColorButton>
+#include <KMessageWidget>
 #include <QCheckBox>
 #include <QColor>
 #include <QComboBox>
@@ -106,10 +108,23 @@ public:
         QVBoxLayout *layout = new QVBoxLayout;
         layout->setContentsMargins(0, 0, 0, 0);
 
-        lineEdit_ = new QLineEdit;
         connect(lineEdit_, &QLineEdit::textChanged, this,
                 &OptionWidget::valueChanged);
         layout->addWidget(lineEdit_);
+        if (readBool(option.properties(), "IsRegex")) {
+            lineEdit_->setValidator(new RegexValidator(lineEdit_));
+            auto *errorMessage =
+                new KMessageWidget(_("Invalid regular expression"), this);
+            errorMessage->setMessageType(KMessageWidget::Error);
+            errorMessage->setCloseButtonVisible(false);
+            errorMessage->setWordWrap(true);
+            layout->addWidget(errorMessage);
+            auto updateError = [this, errorMessage]() {
+                errorMessage->setVisible(!lineEdit_->hasAcceptableInput());
+            };
+            connect(lineEdit_, &QLineEdit::textChanged, this, updateError);
+            updateError();
+        }
         setLayout(layout);
     }
 
@@ -123,6 +138,8 @@ public:
     }
 
     void restoreToDefault() override { lineEdit_->setText(defaultValue_); }
+
+    bool isValid() const override { return lineEdit_->hasAcceptableInput(); }
 
 private:
     QLineEdit *lineEdit_;

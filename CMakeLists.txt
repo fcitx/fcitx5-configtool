@@ -75,7 +75,7 @@ if (HAVE_QT_WAYLAND)
     pkg_check_modules(WaylandClient "wayland-client" REQUIRED IMPORTED_TARGET)
 endif()
 
-find_package(Fcitx5Core 5.1.13 REQUIRED)
+find_package(Fcitx5Core 5.1.22 REQUIRED)
 find_package(Fcitx5Config REQUIRED)
 find_package(Fcitx5Utils REQUIRED)
 find_package(Fcitx5Qt${QT_MAJOR_VERSION}DBusAddons 5.1.4 REQUIRED)
