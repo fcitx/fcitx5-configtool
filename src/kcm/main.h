@@ -11,6 +11,7 @@
 #include "dbusprovider.h"
 #include "font.h"
 #include "imconfig.h"
+#include "regexvalidator.h"
 #include <KPluginMetaData>
 #include <KQuickConfigModule>
 #include <QFont>
@@ -32,6 +33,7 @@ class FcitxModule : public KQuickConfigModule {
     Q_PROPERTY(AddonProxyModel *addonModel READ addonModel CONSTANT)
     Q_PROPERTY(bool availability READ availability NOTIFY availabilityChanged)
     Q_PROPERTY(bool canRestart READ canRestart NOTIFY canRestartChanged)
+    Q_PROPERTY(QValidator *regexValidator READ regexValidator CONSTANT)
 public:
     FcitxModule(QObject *parent, const KPluginMetaData &metaData);
     virtual ~FcitxModule() override;
@@ -41,6 +43,7 @@ public:
     auto addonModel() const { return addonProxyModel_; }
     bool availability() const { return dbus_->available(); }
     bool canRestart() const { return dbus_->canRestart(); }
+    QValidator *regexValidator() const { return regexValidator_; }
 
 public Q_SLOTS:
     void load() override;
@@ -110,6 +113,7 @@ private:
     LayoutProvider *layoutProvider_;
     FlatAddonModel *addonModel_;
     AddonProxyModel *addonProxyModel_;
+    RegexValidator *regexValidator_;
     QMap<int, QPointer<QQuickItem>> pages_;
     struct XKBStateDeleter {
         void operator()(struct xkb_state *state) const {
