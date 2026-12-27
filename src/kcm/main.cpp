@@ -74,7 +74,8 @@ FcitxModule::FcitxModule(QObject *parent, const KPluginMetaData &metaData)
       imConfig_(new IMConfig(dbus_, IMConfig::Flatten, this)),
       layoutProvider_(new LayoutProvider(dbus_, this)),
       addonModel_(new FlatAddonModel(this)),
-      addonProxyModel_(new AddonProxyModel(this)) {
+      addonProxyModel_(new AddonProxyModel(this)),
+      regexValidator_(new RegexValidator(this)) {
     qmlRegisterAnonymousType<FilteredIMModel>("", 1);
     qmlRegisterAnonymousType<IMProxyModel>("", 1);
     qmlRegisterAnonymousType<LanguageModel>("", 1);
