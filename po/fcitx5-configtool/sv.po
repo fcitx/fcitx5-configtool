@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-27 20:24+0000\n"
+"POT-Creation-Date: 2026-12-28 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -49,11 +49,11 @@ msgstr "variant"
 
 #: layout/layoutviewerapp.cpp:46
 msgid "Keyboard <model>"
-msgstr ""
+msgstr "Tangentbord <model>"
 
 #: layout/layoutviewerapp.cpp:46
 msgid "model"
-msgstr ""
+msgstr "modell"
 
 #: layout/MainWindow.qml:20
 #, kde-format
@@ -63,72 +63,72 @@ msgstr "Visare för tangentbordslayout"
 #: layout/MainWindow.qml:56
 #, kde-format
 msgid "Group %1"
-msgstr ""
+msgstr "Grupp %1"
 
 #: layout/MainWindow.qml:66
 #, kde-format
 msgid "Keyboard Model:"
-msgstr ""
+msgstr "Tangentbordsmodell:"
 
 #: layout/MainWindow.qml:137
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr ""
+msgstr "Tryck på tangenter för att testa layouten."
 
 #: layout/MainWindow.qml:138
 #, kde-format
 msgid "Click the keyboard preview to test keys."
-msgstr ""
+msgstr "Klicka på tangentbordsförhandsvisningen för att testa tangenterna."
 
 #: layout/keyboardlayoutmodel.cpp:105
 msgctxt "Keycap label"
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl"
 
 #: layout/keyboardlayoutmodel.cpp:108
 msgctxt "Keycap label"
 msgid "Shift"
-msgstr ""
+msgstr "Skift"
 
 #: layout/keyboardlayoutmodel.cpp:111
 msgctxt "Keycap label"
 msgid "Alt"
-msgstr ""
+msgstr "Alt"
 
 #: layout/keyboardlayoutmodel.cpp:114
 msgctxt "Keycap label"
 msgid "Super"
-msgstr ""
+msgstr "Super"
 
 #: layout/keyboardlayoutmodel.cpp:117
 msgctxt "Keycap label"
 msgid "Hyper"
-msgstr ""
+msgstr "Hyper"
 
 #: layout/keyboardlayoutmodel.cpp:120
 msgctxt "Keycap label"
 msgid "Meta"
-msgstr ""
+msgstr "Meta"
 
 #: layout/keyboardlayoutmodel.cpp:122
 msgctxt "Keycap label"
 msgid "AltGr"
-msgstr ""
+msgstr "AltGr"
 
 #: layout/keyboardlayoutmodel.cpp:124
 msgctxt "Keycap label"
 msgid "Level 5"
-msgstr ""
+msgstr "Nivå 5"
 
 #: layout/keyboardlayoutmodel.cpp:126
 msgctxt "Keycap label"
 msgid "Compose"
-msgstr ""
+msgstr "Compose"
 
 #: layout/keyboardlayoutmodel.cpp:128
 msgctxt "Keycap label"
 msgid "Esc"
-msgstr ""
+msgstr "Esc"
 
 #: src/configtool/mainwindow.cpp:57 src/lib/configlib/addonmodel.cpp:36
 msgid "Input Method"
@@ -313,7 +313,7 @@ msgstr "Gruppnamn:"
 
 #: src/lib/configwidgetslib/layoutselector.cpp:55
 msgid "&Preview"
-msgstr ""
+msgstr "&Förhandsgranska"
 
 #: src/lib/configwidgetslib/layoutselector.cpp:83
 msgid "&Clear"
@@ -377,7 +377,7 @@ msgstr "Inaktivera %1"
 
 #: src/lib/configwidgetslib/optionwidget.cpp:117
 msgid "Invalid regular expression"
-msgstr ""
+msgstr "Ogiltigt reguljärt uttryck"
 
 #: src/lib/configwidgetslib/optionwidget.cpp:550
 #, kde-format
@@ -514,7 +514,7 @@ msgstr "Kontrollerar om Fcitx körs …"
 
 #: src/migrator/app/taskpage.cpp:273
 msgid "Fcitx is started."
-msgstr "Fcitx är startat."
+msgstr "Fcitx har startat."
 
 #: src/migrator/app/main.cpp:22
 #: src/migrator/app/org.fcitx.fcitx5-migrator.desktop.in:2

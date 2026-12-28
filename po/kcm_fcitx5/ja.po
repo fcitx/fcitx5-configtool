@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-27 20:24+0000\n"
+"POT-Creation-Date: 2026-12-28 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2026\n"
 "Language-Team: Japanese (https://app.transifex.com/fcitx/teams/12005/ja/)\n"
@@ -53,7 +53,7 @@ msgstr "追加"
 #: src/kcm/ui/StringOption.qml:44
 #, kde-format
 msgid "Invalid regular expression"
-msgstr ""
+msgstr "無効な正規表現です"
 
 #: src/kcm/ui/AddonPage.qml:18
 #, kde-format

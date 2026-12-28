@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-27 20:24+0000\n"
+"POT-Creation-Date: 2026-12-28 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -52,7 +52,7 @@ msgstr "Lägg till"
 #: src/kcm/ui/StringOption.qml:44
 #, kde-format
 msgid "Invalid regular expression"
-msgstr ""
+msgstr "Ogiltigt reguljärt uttryck"
 
 #: src/kcm/ui/AddonPage.qml:18
 #, kde-format
@@ -215,7 +215,7 @@ msgstr "Lägg till inmatningsmetod…"
 #: src/kcm/ui/main.qml:237
 #, kde-format
 msgid "Cannot connect to Fcitx by DBus, is Fcitx running?"
-msgstr "Kan inte ansluta till Fcitx via DBus. Kör Fcitx?"
+msgstr "Det går inte att ansluta till Fcitx via D-Bus. Körs Fcitx?"
 
 #: src/kcm/ui/main.qml:245
 #, kde-format
@@ -304,12 +304,12 @@ msgstr "Variant:"
 #: src/kcm/ui/SelectLayoutSheet.qml:162
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr ""
+msgstr "Tryck på tangenter för att testa layouten."
 
 #: src/kcm/ui/SelectLayoutSheet.qml:163
 #, kde-format
 msgid "Click the keyboard preview to test keys."
-msgstr ""
+msgstr "Klicka på tangentbordsförhandsvisningen för att testa tangenterna."
 
 #: src/kcm/ui/SelectLayoutSheet.qml:174
 #, kde-format
