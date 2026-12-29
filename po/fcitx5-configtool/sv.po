@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-28 20:24+0000\n"
+"POT-Creation-Date: 2026-12-29 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -123,7 +123,7 @@ msgstr "Nivå 5"
 #: layout/keyboardlayoutmodel.cpp:126
 msgctxt "Keycap label"
 msgid "Compose"
-msgstr "Compose"
+msgstr "Kombinera"
 
 #: layout/keyboardlayoutmodel.cpp:128
 msgctxt "Keycap label"
@@ -313,7 +313,7 @@ msgstr "Gruppnamn:"
 
 #: src/lib/configwidgetslib/layoutselector.cpp:55
 msgid "&Preview"
-msgstr "&Förhandsgranska"
+msgstr "&Förhandsvisa"
 
 #: src/lib/configwidgetslib/layoutselector.cpp:83
 msgid "&Clear"

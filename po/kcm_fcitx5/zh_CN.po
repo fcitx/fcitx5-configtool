@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-28 20:24+0000\n"
+"POT-Creation-Date: 2026-12-29 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Xuetian Weng <wengxt@gmail.com>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/fcitx/teams/12005/"
@@ -55,7 +55,7 @@ msgstr "添加"
 #: src/kcm/ui/StringOption.qml:44
 #, kde-format
 msgid "Invalid regular expression"
-msgstr ""
+msgstr "非法正则表达式"
 
 #: src/kcm/ui/AddonPage.qml:18
 #, kde-format
@@ -302,12 +302,12 @@ msgstr "变体："
 #: src/kcm/ui/SelectLayoutSheet.qml:162
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr ""
+msgstr "按下按键以测试布局。"
 
 #: src/kcm/ui/SelectLayoutSheet.qml:163
 #, kde-format
 msgid "Click the keyboard preview to test keys."
-msgstr ""
+msgstr "点击键盘预览以测试按键"
 
 #: src/kcm/ui/SelectLayoutSheet.qml:174
 #, kde-format
