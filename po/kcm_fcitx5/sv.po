@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_fcitx5\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-29 20:24+0000\n"
+"POT-Creation-Date: 2027-01-01 20:24+0000\n"
 "PO-Revision-Date: 2020-08-01 05:15+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
@@ -304,7 +304,7 @@ msgstr "Variant:"
 #: src/kcm/ui/SelectLayoutSheet.qml:162
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr "Tryck på tangenter för att testa layouten."
+msgstr "Tryck på tangenterna för att testa layouten."
 
 #: src/kcm/ui/SelectLayoutSheet.qml:163
 #, kde-format

@@ -3,15 +3,15 @@
 # This file is distributed under the same license as the fcitx5-configtool package.
 #
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2027
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: fcitx5-configtool\n"
 "Report-Msgid-Bugs-To: fcitx-dev@googlegroups.com\n"
-"POT-Creation-Date: 2026-12-29 20:24+0000\n"
+"POT-Creation-Date: 2027-01-01 20:24+0000\n"
 "PO-Revision-Date: 2017-11-23 04:55+0000\n"
-"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2027\n"
 "Language-Team: Swedish (https://app.transifex.com/fcitx/teams/12005/sv/)\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
@@ -73,7 +73,7 @@ msgstr "Tangentbordsmodell:"
 #: layout/MainWindow.qml:137
 #, kde-format
 msgid "Press keys to test the layout."
-msgstr "Tryck på tangenter för att testa layouten."
+msgstr "Tryck på tangenterna för att testa layouten."
 
 #: layout/MainWindow.qml:138
 #, kde-format
@@ -123,7 +123,7 @@ msgstr "Nivå 5"
 #: layout/keyboardlayoutmodel.cpp:126
 msgctxt "Keycap label"
 msgid "Compose"
-msgstr "Kombinera"
+msgstr "Compose"
 
 #: layout/keyboardlayoutmodel.cpp:128
 msgctxt "Keycap label"
